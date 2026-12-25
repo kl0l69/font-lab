@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>معمل الخطوط — جرّب كل خطوط الحقيبة بجملة واحدة</title>
+<meta name="description" content="اكتب جملة وشوفها في ١١٢ خط عربي وإنجليزي في نفس اللحظة، وغيّر الحجم والوزن، وأضف خطوطك الخاصة وجرّبها.">
+<meta name="theme-color" content="#f2efe8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23c2402a'/%3E%3Ctext x='50' y='72' font-size='64' font-family='Georgia,serif' fill='%23fbf9f4' text-anchor='middle'%3EAa%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#top">
+    <span class="mark">Aa</span>
+    <span class="brand-txt">
+      <strong>معمل الخطوط</strong>
+      <span class="brand-sub">FONT&nbsp;LAB</span>
+    </span>
+  </a>
+
+  <label class="search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.3-4.3"/></svg>
+    <input id="search" type="search" placeholder="دوّر على خط…" autocomplete="off" spellcheck="false" aria-label="ابحث عن خط">
+    <kbd>/</kbd>
+  </label>
+
+  <div class="top-acts">
+    <button id="shuffle" class="icon-btn" title="خلط الترتيب" aria-label="خلط الترتيب">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg>
+    </button>
+    <button id="theme" class="icon-btn" title="تبديل الوضع" aria-label="تبديل الوضع الليلي">
+      <svg viewBox="0 0 24 24" aria-hidden="true" class="ic-sun"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true" class="ic-moon"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <p class="eyebrow">حقيبة المصمم · نسخة الويب</p>
+    <h1>اكتب جملة واحدة،<br>وشوفها في <span class="num">١١٢</span> خط.</h1>
+    <p class="lede">
+      كل خطوط الحقيبة — عربي وإنجليزي — بتظهر بنفس الجملة في نفس اللحظة.
+      غيّر النص والحجم والوزن، وأضف خطوطك الخاصة وجرّبها على طول.
+    </p>
+    <ul class="stats">
+      <li><b id="stat-total">112</b><span>عيلة خط</span></li>
+      <li><b id="stat-ar">39</b><span>عربي</span></li>
+      <li><b id="stat-la">73</b><span>لاتيني</span></li>
+      <li><b>OFL</b><span>مجاني تجاريًا</span></li>
+    </ul>
+  </section>
+
+  <section class="console" aria-label="أدوات التجربة">
+    <div class="console-fields">
+      <div class="field">
+        <div class="field-head">
+          <label for="txt-ar">نص عربي</label>
+          <button class="mini" data-reset="ar" title="رجّع النص الأصلي">رجّع</button>
+        </div>
+        <textarea id="txt-ar" rows="2" dir="rtl" spellcheck="false">التصميم الجيد يُرى قبل أن يُقرأ</textarea>
+      </div>
+      <div class="field">
+        <div class="field-head">
+          <label for="txt-la">English sample</label>
+          <button class="mini" data-reset="la" title="Reset text">Reset</button>
+        </div>
+        <textarea id="txt-la" rows="2" dir="ltr" spellcheck="false">The quick brown fox jumps over the lazy dog</textarea>
+      </div>
+    </div>
+
+    <div class="console-row">
+      <div class="ctl ctl-size">
+        <label for="size">الحجم</label>
+        <input id="size" type="range" min="18" max="96" step="1" value="40">
+        <output id="size-out">40</output>
+      </div>
+
+      <div class="ctl">
+        <label for="weight">الوزن</label>
+        <select id="weight">
+          <option value="auto">حسب الخط</option>
+        </select>
+      </div>
+
+      <div class="ctl ctl-script" role="group" aria-label="اللغة">
+        <button class="seg is-on" data-script="all">الكل</button>
+        <button class="seg" data-script="arabic">عربي</button>
+        <button class="seg" data-script="latin">لاتيني</button>
+      </div>
+
+      <button id="add-font" class="btn-accent">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        أضف خط
+      </button>
+    </div>
+  </section>
+
+  <div class="toolbar">
+    <div class="chips" id="chips" role="group" aria-label="الفئة">
+      <button class="chip is-on" data-cat="all">الكل</button>
+      <button class="chip" data-cat="sans">سَنس</button>
+      <button class="chip" data-cat="serif">سِريف</button>
+      <button class="chip" data-cat="display">دِسبلاي</button>
+      <button class="chip" data-cat="slab">سْلاب</button>
+      <button class="chip" data-cat="script">سكريبت</button>
+    </div>
+    <p class="count" id="count"></p>
+  </div>
+
+  <section id="grid" class="grid" aria-label="الخطوط"></section>
+
+  <p class="empty" id="empty" hidden>مفيش خط بالاسم ده. جرّب كلمة تانية أو شيل الفلاتر.</p>
+
+</main>
+
+<footer class="foot">
+  <div>
+    <strong>معمل الخطوط</strong>
+    <span>بيستخدم خطوط <a href="https://fonts.google.com" target="_blank" rel="noopener">Google Fonts</a> و<a href="https://www.fontshare.com" target="_blank" rel="noopener">Fontshare</a> — كلها مجانية للاستخدام التجاري (SIL OFL 1.1 و ITF Free Font License).</span>
+  </div>
+  <div class="foot-note">
+    الخطوط بتتحمّل من مصادرها الرسمية وقت ما تحتاجها بس، فالصفحة بتفتح بسرعة.
+    <span class="sig">صنع بـ arsinek</span>
+  </div>
+</footer>
+
+<dialog id="dlg" class="dlg">
+  <form method="dialog" class="dlg-in">
+    <div class="dlg-head">
+      <h2>أضف خط من عندك</h2>
+      <button class="icon-btn" value="close" aria-label="إغلاق">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <label class="drop" id="drop">
+      <input type="file" id="file" accept=".ttf,.otf,.woff,.woff2,font/ttf,font/otf,font/woff,font/woff2" multiple hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+      <b>اسحب ملف الخط هنا</b>
+      <span>أو اضغط للاختيار — TTF · OTF · WOFF · WOFF2</span>
+    </label>
+    <p class="dlg-note">
+      الملفات بتتحفظ في المتصفح عندك بس، ومش بتترفع لأي مكان.
+      تقدر تضيف أكتر من خط مرة واحدة، وهيفضلوا موجودين لما ترجع تاني.
+    </p>
+    <ul class="mine-list" id="mine-list"></ul>
+  </form>
+</dialog>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="fonts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
