@@ -2511,3 +2511,34 @@ input[type='range']::-webkit-slider-thumb {
     scroll-behavior: auto !important;
   }
 }
+
+/* عدد العناصر في شرائح الفلترة */
+.chip-count {
+  font-style: normal;
+  font-size: 0.68em;
+  opacity: 0.6;
+  margin-inline-start: 4px;
+  font-variant-numeric: tabular-nums;
+}
+.chips--style {
+  width: 100%;
+}
+.chips--style .chip {
+  border-style: dashed;
+}
+.chips--style .chip.is-on {
+  border-style: solid;
+}
+
+.hero-tag {
+  display: inline-block;
+  margin-inline-start: 8px;
+  font-size: 0.42em;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft, rgba(120, 120, 255, 0.16));
+  vertical-align: middle;
+}
+.segmented--collection {
+  font-weight: 600;
+}

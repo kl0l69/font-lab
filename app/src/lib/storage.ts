@@ -16,6 +16,8 @@ export const initialState: AppState = {
     weight: 'auto',
     script: 'all',
     category: 'all',
+    style: 'all',
+    collection: 'open',
     query: '',
     sort: 'default',
     shuffleSeed: 1,

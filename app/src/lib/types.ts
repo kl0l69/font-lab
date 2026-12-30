@@ -1,6 +1,6 @@
 export type Script = 'arabic' | 'latin';
 export type Category = 'sans' | 'serif' | 'display' | 'slab' | 'script';
-export type Source = 'google' | 'fontshare' | 'local';
+export type Source = 'google' | 'fontshare' | 'local' | 'hosted';
 export type SortKey = 'default' | 'az' | 'za' | 'random';
 
 /** عائلة خط من الحقيبة (خط ويب من Google Fonts أو Fontshare). */
@@ -18,7 +18,14 @@ export interface Family {
   fontshareSlug?: string | null;
   index?: number;
   /** ofl = مفتوح المصدر (مسموح التوزيع) · itf = ITF Free Font (مش مسموح) */
-  license?: 'ofl' | 'itf';
+  license?: 'ofl' | 'itf' | 'mine';
+  style?: string | null;
+  /** ملفات الخط المستضافة مع الموقع (مفتوحة أو خطوط المستخدم) */
+  hosted?: { weight: number; file: string }[] | null;
+  /** خط من مجموعة المستخدم الخاصة */
+  mine?: boolean;
+  licenseName?: string | null;
+  licenseFile?: string | null;
 }
 
 /** خط أضافه المستخدم: الملف نفسه محفوظ في IndexedDB. */
@@ -82,6 +89,9 @@ export interface LabSettings {
   weight: 'auto' | number;
   script: 'all' | Script;
   category: 'all' | Category;
+  style: 'all' | string;
+  /** المكتبة المفتوحة أو خطوط المستخدم */
+  collection: 'open' | 'mine';
   query: string;
   sort: SortKey;
   shuffleSeed: number;
@@ -112,7 +122,12 @@ export interface FontItem {
   source: Source;
   designers: string;
   custom: boolean;
-  license: 'ofl' | 'itf';
+  license: 'ofl' | 'itf' | 'mine';
+  style?: string | null;
+  hosted?: { weight: number; file: string }[] | null;
+  mine?: boolean;
+  licenseName?: string | null;
+  licenseFile?: string | null;
   slug?: string | null;
   googleFamily?: string | null;
 }

@@ -54,7 +54,7 @@ export function FontCard({ item, index, globalWeight, size, onOpen }: Props) {
 
   return (
     <article
-      className={cx('card', ready && 'is-ready', item.custom && 'card--custom')}
+      className={cx('card', ready && 'is-ready', (item.custom || item.mine) && 'card--custom')}
       ref={ref}
       style={{ ['--fam' as string]: `"${item.family}"`, ['--w' as string]: weight }}
     >
@@ -63,8 +63,8 @@ export function FontCard({ item, index, globalWeight, size, onOpen }: Props) {
         <button type="button" className="fname" onClick={() => onOpen(item)} title="افتح عيّنة الخط">
           {item.name}
         </button>
-        <span className={cx('tag', item.custom && 'tag--mine')}>
-          {item.custom ? 'خطك' : CAT_LABEL[item.category] || item.category}
+        <span className={cx('tag', (item.custom || item.mine) && 'tag--mine')}>
+          {item.custom ? 'خطك' : item.mine ? 'من خطوطك' : CAT_LABEL[item.category] || item.category}
         </span>
       </div>
 

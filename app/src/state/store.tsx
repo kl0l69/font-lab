@@ -9,6 +9,8 @@ import {
   type ReactNode,
 } from 'react';
 import { FONTS } from '../data/fonts';
+import { HOSTED } from '../data/hosted';
+import { MINE } from '../data/mine';
 import { ensureCustomFont, forgetCustomFont } from '../lib/fontload';
 import { deleteFontFile } from '../lib/idb';
 import { clearState, initialState, loadState, saveState } from '../lib/storage';
@@ -125,7 +127,8 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       license: 'ofl',
     }));
 
-    const builtInItems: FontItem[] = FONTS.map((f) => ({
+    const allFamilies: Family[] = [...FONTS, ...HOSTED, ...MINE];
+    const builtInItems: FontItem[] = allFamilies.map((f) => ({
       id: f.id,
       name: f.name,
       family: f.family,
@@ -136,8 +139,13 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       designers: f.designers,
       custom: false,
       license: f.license ?? 'ofl',
+      style: f.style ?? null,
       slug: f.fontshareSlug,
       googleFamily: f.googleFamily,
+      hosted: f.hosted ?? null,
+      mine: f.mine ?? false,
+      licenseName: f.licenseName ?? null,
+      licenseFile: f.licenseFile ?? null,
     }));
 
     const items = [...customItems, ...builtInItems];
@@ -146,10 +154,20 @@ export function StoreProvider({ children }: { children: ReactNode }) {
 
     const q = state.lab.query.trim().toLowerCase();
     let visible = items.filter((i) => !hiddenSet.has(i.id));
+    // مجموعة المستخدم منفصلة تمامًا عن المكتبة المفتوحة
+    visible = visible.filter((i) => (state.lab.collection === 'mine' ? !!i.mine : !i.mine));
     if (state.lab.script !== 'all') visible = visible.filter((i) => i.script === state.lab.script);
     if (state.lab.category !== 'all') visible = visible.filter((i) => i.category === state.lab.category);
+    if (state.lab.style && state.lab.style !== 'all') visible = visible.filter((i) => i.style === state.lab.style);
     if (q) visible = visible.filter((i) => `${i.name} ${i.designers}`.toLowerCase().includes(q));
 
+    if (state.lab.sort === 'default') {
+      // العربي الأول زي مواقع الخطوط العربية
+      visible = [...visible].sort((a, b) => {
+        if (a.script !== b.script) return a.script === 'arabic' ? -1 : 1;
+        return 0;
+      });
+    }
     if (state.lab.sort === 'az') visible = [...visible].sort((a, b) => a.name.localeCompare(b.name));
     if (state.lab.sort === 'za') visible = [...visible].sort((a, b) => b.name.localeCompare(a.name));
     if (state.lab.sort === 'random') {
@@ -164,7 +182,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
 
     return {
       state,
-      families: FONTS,
+      families: allFamilies,
       items,
       itemById: (id) => (id ? map.get(id) : undefined),
       visibleItems: visible,

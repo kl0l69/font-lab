@@ -16,6 +16,13 @@ export function licenseInfo(item: FontItem): LicenseInfo {
   if (item.custom) {
     return { label: 'خطك', allowsFile: true, note: 'الملف على جهازك أصلًا — تقدر تنزّله من الحقيبة.' };
   }
+  if (item.mine) {
+    return {
+      label: 'من مجموعة خطوطك',
+      allowsFile: false,
+      note: 'خط من ملفاتك الخاصة — مش من مكتبة التراخيص المفتوحة، فمفيش تنزيل عام منه.',
+    };
+  }
   if (item.license === 'itf') {
     return {
       label: 'ITF Free Font License',
@@ -25,9 +32,10 @@ export function licenseInfo(item: FontItem): LicenseInfo {
     };
   }
   return {
-    label: item.source === 'google' ? 'SIL OFL / Apache 2.0' : 'SIL OFL 1.1',
+    label: item.licenseName || (item.source === 'google' ? 'SIL OFL / Apache 2.0' : 'SIL OFL 1.1'),
     allowsFile: true,
     note: 'مفتوح المصدر — مسموح تستخدمه وتعيد توزيعه مع نص الترخيص.',
+    pageUrl: item.licenseFile ? `${(import.meta as { env?: { BASE_URL?: string } }).env?.BASE_URL || './'}${item.licenseFile}` : undefined,
   };
 }
 
@@ -101,6 +109,12 @@ export async function downloadFontFile(item: FontItem, weight: number): Promise<
         : pool.find((f) => /U\+0000-00FF/i.test(f.range)) || pool[0];
       url = preferred.url;
       subset = /U\+06/i.test(preferred.range) ? 'arabic' : /U\+0000-00FF/i.test(preferred.range) ? 'latin' : '';
+    } else if (item.source === 'hosted') {
+      const base = (import.meta as { env?: { BASE_URL?: string } }).env?.BASE_URL || './';
+      const file = (item.hosted || []).find((f) => f.weight === weight) || item.hosted?.[0];
+      if (!file) return { ok: false, message: 'مفيش ملف للوزن ده' };
+      url = `${base}${file.file}`.replace(/([^:]\/)\/{2,}/g, '$1');
+      subset = 'arabic';
     } else if (item.source === 'fontshare') {
       const css = await fetchCss(`https://api.fontshare.com/v2/css?f[]=${item.slug}@${weight}&display=swap`);
       const faces = parseFaces(css);

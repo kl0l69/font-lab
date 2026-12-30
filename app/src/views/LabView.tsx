@@ -26,11 +26,28 @@ export function LabView({ onOpenFont, onAddFont, onOpenBag }: Props) {
   const { state, items, visibleItems, patchLab } = useStore();
   const searchRef = useRef<HTMLInputElement | null>(null);
 
+  const counts = useMemo(() => {
+    const byScript: Record<string, number> = { all: items.length, arabic: 0, latin: 0 };
+    const byCat: Record<string, number> = { all: items.length };
+    const byStyle: Record<string, number> = {};
+    for (const i of items) {
+      byScript[i.script] = (byScript[i.script] ?? 0) + 1;
+      byCat[i.category] = (byCat[i.category] ?? 0) + 1;
+      if (i.style) byStyle[i.style] = (byStyle[i.style] ?? 0) + 1;
+    }
+    const styles = Object.keys(byStyle).sort((a, b) => byStyle[b] - byStyle[a]);
+    return { byScript, byCat, byStyle, styles };
+  }, [items]);
+
+  const mineCount = useMemo(() => items.filter((i) => i.mine).length, [items]);
+  const openCount = useMemo(() => items.filter((i) => !i.mine).length, [items]);
+
   const stats = useMemo(() => {
-    const arabic = items.filter((i) => i.script === 'arabic').length;
-    const latin = items.filter((i) => i.script === 'latin').length;
-    return { total: items.length, arabic, latin, custom: state.custom.length, hidden: state.hidden.length };
-  }, [items, state.custom.length, state.hidden.length]);
+    const scope = items.filter((i) => (state.lab.collection === 'mine' ? !!i.mine : !i.mine));
+    const arabic = scope.filter((i) => i.script === 'arabic').length;
+    const latin = scope.filter((i) => i.script === 'latin').length;
+    return { total: scope.length, arabic, latin, custom: state.custom.length, hidden: state.hidden.length };
+  }, [items, state.lab.collection, state.custom.length, state.hidden.length]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -53,6 +70,7 @@ export function LabView({ onOpenFont, onAddFont, onOpenBag }: Props) {
           اكتب جملة واحدة،
           <br />
           وشوفها في <span className="num">{stats.total}</span> خط.
+          {state.lab.collection === 'mine' ? <span className="hero-tag">خطوطك</span> : null}
         </h1>
         <p className="lede">
           كل خطوط الحقيبة — عربي وإنجليزي — بتظهر بنفس الجملة في نفس اللحظة. غيّر النص والحجم والوزن، وأضف خطوطك
@@ -174,6 +192,29 @@ export function LabView({ onOpenFont, onAddFont, onOpenBag }: Props) {
         </div>
 
         <div className="filterbar">
+          <div className="segmented segmented--collection" role="tablist" aria-label="المجموعة">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={state.lab.collection === 'open'}
+              className={cx(state.lab.collection === 'open' && 'is-on')}
+              onClick={() => patchLab({ collection: 'open', style: 'all' })}
+            >
+              المكتبة المفتوحة
+              <i className="chip-count">{openCount}</i>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={state.lab.collection === 'mine'}
+              className={cx(state.lab.collection === 'mine' && 'is-on')}
+              onClick={() => patchLab({ collection: 'mine', style: 'all' })}
+            >
+              خطوطي
+              <i className="chip-count">{mineCount}</i>
+            </button>
+          </div>
+
           <div className="segmented" role="tablist" aria-label="اللغة">
             {[
               { key: 'all', label: 'الكل' },
@@ -189,6 +230,7 @@ export function LabView({ onOpenFont, onAddFont, onOpenBag }: Props) {
                 onClick={() => patchLab({ script: tab.key as typeof state.lab.script })}
               >
                 {tab.label}
+                <i className="chip-count">{counts.byScript[tab.key] ?? 0}</i>
               </button>
             ))}
           </div>
@@ -202,9 +244,33 @@ export function LabView({ onOpenFont, onAddFont, onOpenBag }: Props) {
                 onClick={() => patchLab({ category: c.key })}
               >
                 {c.label}
+                <i className="chip-count">{counts.byCat[c.key] ?? 0}</i>
               </button>
             ))}
           </div>
+
+          {counts.styles.length ? (
+            <div className="chips chips--style" aria-label="أسلوب الخط العربي">
+              <button
+                type="button"
+                className={cx('chip', (!state.lab.style || state.lab.style === 'all') && 'is-on')}
+                onClick={() => patchLab({ style: 'all' })}
+              >
+                كل الأساليب
+              </button>
+              {counts.styles.map((st) => (
+                <button
+                  key={st}
+                  type="button"
+                  className={cx('chip', state.lab.style === st && 'is-on')}
+                  onClick={() => patchLab({ style: st })}
+                >
+                  {st}
+                  <i className="chip-count">{counts.byStyle[st]}</i>
+                </button>
+              ))}
+            </div>
+          ) : null}
 
           <label className="search search--inline">
             <IconSearch />

@@ -19,8 +19,33 @@ export function cssUrl(fam: Family, weights: number[]): string {
 }
 
 /** يحمّل ورقة أنماط العائلة عند أول حاجة لها، ويرجّع نفس الوعد بعد كده. */
+const hostedStyle = new Set<string>();
+
+/** يحقن @font-face للخطوط المستضافة مع الموقع (ملفات محلية). */
+function ensureHosted(fam: Family): Promise<void> {
+  if (hostedStyle.has(fam.id)) return Promise.resolve();
+  hostedStyle.add(fam.id);
+  const base = (import.meta as { env?: { BASE_URL?: string } }).env?.BASE_URL || './';
+  const faces = (fam.hosted || [])
+    .map((f) => {
+      const url = `${base}${f.file}`.replace(/([^:]\/)\/{2,}/g, '$1');
+      return `@font-face{font-family:"${fam.family}";src:url("${url}") format("woff2");font-weight:${f.weight};font-style:normal;font-display:swap;}`;
+    })
+    .join('\n');
+  const style = document.createElement('style');
+  style.dataset.flHosted = fam.id;
+  style.textContent = faces;
+  document.head.appendChild(style);
+  const last = fam.hosted?.[fam.hosted.length - 1]?.weight ?? 400;
+  return Promise.resolve()
+    .then(() => document.fonts?.load(`${last} 32px "${fam.family}"`))
+    .then(() => undefined)
+    .catch(() => undefined);
+}
+
 export function ensureFamily(fam: Family, weights: number[]): Promise<void> {
   if (fam.source === 'local') return Promise.resolve();
+  if (fam.source === 'hosted') return ensureHosted(fam);
   const ws = [...new Set(weights)].sort((a, b) => a - b);
   const key = `${fam.id}@${ws.join(',')}`;
   const cached = loadedLinks.get(key);
