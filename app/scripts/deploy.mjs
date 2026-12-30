@@ -23,9 +23,13 @@ for (const entry of entries) {
   await rm(path.join(root, entry), { recursive: true, force: true });
 }
 
+// ناتج البناء في مجلد site/ (ده اللي بيترفع على Pages)، وكمان في جذر الريبو للتوافق.
+const site = path.join(root, 'site');
+await rm(site, { recursive: true, force: true });
+await mkdir(site, { recursive: true });
+
 for (const entry of await readdir(dist)) {
   await cp(path.join(dist, entry), path.join(root, entry), { recursive: true });
+  await cp(path.join(dist, entry), path.join(site, entry), { recursive: true });
 }
-
-await mkdir(path.join(root, 'assets'), { recursive: true });
 console.log('اتنشر ناتج البناء في جذر الريبو.');

@@ -1,0 +1,4 @@
+exclude:
+  - app
+  - node_modules
+  - site
