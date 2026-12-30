@@ -25,6 +25,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Alexandria",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Alkalami",
@@ -40,6 +42,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Alkalami",
   "fontshareSlug": null,
   "index": 1
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Almarai",
@@ -58,6 +62,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Almarai",
   "fontshareSlug": null,
   "index": 2
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Alyamama",
@@ -79,6 +85,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Alyamama",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Amiri",
@@ -95,6 +103,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Amiri",
   "fontshareSlug": null,
   "index": 2
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Aref Ruqaa",
@@ -111,6 +121,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Aref Ruqaa",
   "fontshareSlug": null,
   "index": 2
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Aref Ruqaa Ink",
@@ -127,6 +139,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Aref Ruqaa Ink",
   "fontshareSlug": null,
   "index": 1
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Baloo Bhaijaan 2",
@@ -146,6 +160,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Baloo Bhaijaan 2",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Blaka",
@@ -161,6 +177,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Blaka",
   "fontshareSlug": null,
   "index": 1
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Blaka Hollow",
@@ -176,6 +194,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Blaka Hollow",
   "fontshareSlug": null,
   "index": 1
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Blaka Ink",
@@ -191,6 +211,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Blaka Ink",
   "fontshareSlug": null,
   "index": 1
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Cairo",
@@ -214,6 +236,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Cairo",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Cairo Play",
@@ -237,6 +261,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Cairo Play",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Changa",
@@ -258,6 +284,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Changa",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:El Messiri",
@@ -276,6 +304,8 @@ export const FONTS: Family[] = [
   "googleFamily": "El Messiri",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Gulzar",
@@ -291,6 +321,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Gulzar",
   "fontshareSlug": null,
   "index": 1
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Harmattan",
@@ -309,6 +341,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Harmattan",
   "fontshareSlug": null,
   "index": 1
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:IBM Plex Sans Arabic",
@@ -330,6 +364,8 @@ export const FONTS: Family[] = [
   "googleFamily": "IBM Plex Sans Arabic",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Jomhuria",
@@ -345,6 +381,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Jomhuria",
   "fontshareSlug": null,
   "index": 1
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Katibeh",
@@ -360,6 +398,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Katibeh",
   "fontshareSlug": null,
   "index": 1
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Kufam",
@@ -380,6 +420,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Kufam",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Lalezar",
@@ -395,6 +437,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Lalezar",
   "fontshareSlug": null,
   "index": 1
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Lemonada",
@@ -414,6 +458,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Lemonada",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Mada",
@@ -436,6 +482,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Mada",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Marhey",
@@ -455,6 +503,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Marhey",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Markazi Text",
@@ -473,6 +523,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Markazi Text",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Mirza",
@@ -491,6 +543,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Mirza",
   "fontshareSlug": null,
   "index": 1
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Noto Kufi Arabic",
@@ -514,6 +568,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Noto Kufi Arabic",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Noto Naskh Arabic",
@@ -532,6 +588,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Noto Naskh Arabic",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Noto Sans Arabic",
@@ -555,6 +613,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Noto Sans Arabic",
   "fontshareSlug": null,
   "index": 6
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Qahiri",
@@ -570,6 +630,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Qahiri",
   "fontshareSlug": null,
   "index": 1
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Rakkas",
@@ -585,6 +647,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Rakkas",
   "fontshareSlug": null,
   "index": 1
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Readex Pro",
@@ -605,6 +669,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Readex Pro",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Reem Kufi",
@@ -623,6 +689,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Reem Kufi",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Reem Kufi Fun",
@@ -641,6 +709,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Reem Kufi Fun",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Rubik",
@@ -662,6 +732,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Rubik",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Scheherazade New",
@@ -680,6 +752,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Scheherazade New",
   "fontshareSlug": null,
   "index": 1
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Tajawal",
@@ -701,6 +775,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Tajawal",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Vibes",
@@ -716,6 +792,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Vibes",
   "fontshareSlug": null,
   "index": 1
+ ,
+  "license": "ofl"
  },
  {
   "id": "f:alpino",
@@ -736,6 +814,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "alpino",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:amulya",
@@ -754,6 +834,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "amulya",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "g:Anton",
@@ -769,6 +851,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Anton",
   "fontshareSlug": "anton",
   "index": 1
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Archivo",
@@ -792,6 +876,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Archivo",
   "fontshareSlug": "archivo",
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "f:array",
@@ -809,6 +895,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "array",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:author",
@@ -829,6 +917,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "author",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "g:Bebas Neue",
@@ -844,6 +934,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Bebas Neue",
   "fontshareSlug": "bebas-neue",
   "index": 1
+ ,
+  "license": "ofl"
  },
  {
   "id": "f:bespoke-sans",
@@ -863,6 +955,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "bespoke-sans",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:bespoke-serif",
@@ -882,6 +976,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "bespoke-serif",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:bevellier",
@@ -904,6 +1000,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "bevellier",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "g:Bodoni Moda",
@@ -924,6 +1022,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Bodoni Moda",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "f:bonny",
@@ -943,6 +1043,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "bonny",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:boska",
@@ -963,6 +1065,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "boska",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "g:Bricolage Grotesque",
@@ -984,6 +1088,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Bricolage Grotesque",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "f:britney",
@@ -1001,6 +1107,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "britney",
   "index": 2
+ ,
+  "license": "itf"
  },
  {
   "id": "f:cabinet-grotesk",
@@ -1023,6 +1131,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "cabinet-grotesk",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:chillax",
@@ -1043,6 +1153,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "chillax",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:chubbo",
@@ -1062,6 +1174,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "chubbo",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:clash-display",
@@ -1082,6 +1196,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "clash-display",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:clash-grotesk",
@@ -1102,6 +1218,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "clash-grotesk",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "g:DM Sans",
@@ -1126,6 +1244,8 @@ export const FONTS: Family[] = [
   "googleFamily": "DM Sans",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "f:erode",
@@ -1145,6 +1265,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "erode",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:excon",
@@ -1165,6 +1287,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "excon",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:expose",
@@ -1183,6 +1307,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "expose",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "g:Familjen Grotesk",
@@ -1201,6 +1327,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Familjen Grotesk",
   "fontshareSlug": "familjen-grotesk",
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Figtree",
@@ -1222,6 +1350,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Figtree",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Fraunces",
@@ -1245,6 +1375,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Fraunces",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "f:gambarino",
@@ -1260,6 +1392,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "gambarino",
   "index": 1
+ ,
+  "license": "itf"
  },
  {
   "id": "f:gambetta",
@@ -1279,6 +1413,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "gambetta",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "g:Geist",
@@ -1302,6 +1438,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Geist",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "f:general-sans",
@@ -1322,6 +1460,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "general-sans",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:hoover",
@@ -1341,6 +1481,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "hoover",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "g:Instrument Sans",
@@ -1359,6 +1501,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Instrument Sans",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Instrument Serif",
@@ -1374,6 +1518,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Instrument Serif",
   "fontshareSlug": null,
   "index": 1
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Inter",
@@ -1397,6 +1543,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Inter",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "f:kihim",
@@ -1412,6 +1560,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "kihim",
   "index": 1
+ ,
+  "license": "itf"
  },
  {
   "id": "f:kola",
@@ -1427,6 +1577,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "kola",
   "index": 1
+ ,
+  "license": "itf"
  },
  {
   "id": "g:Manrope",
@@ -1448,6 +1600,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Manrope",
   "fontshareSlug": "manrope",
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "f:melodrama",
@@ -1467,6 +1621,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "melodrama",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "g:Montserrat",
@@ -1490,6 +1646,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Montserrat",
   "fontshareSlug": "montserrat",
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "f:neco",
@@ -1508,6 +1666,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "neco",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:new-title",
@@ -1527,6 +1687,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "new-title",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:nippo",
@@ -1546,6 +1708,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "nippo",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "g:Onest",
@@ -1569,6 +1733,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Onest",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Oswald",
@@ -1589,6 +1755,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Oswald",
   "fontshareSlug": "oswald",
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Outfit",
@@ -1612,6 +1780,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Outfit",
   "fontshareSlug": "outfit",
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "f:panchang",
@@ -1633,6 +1803,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "panchang",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:pilcrow-rounded",
@@ -1652,6 +1824,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "pilcrow-rounded",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "g:Playfair Display",
@@ -1672,6 +1846,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Playfair Display",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "f:plein",
@@ -1691,6 +1867,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "plein",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "g:Plus Jakarta Sans",
@@ -1712,6 +1890,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Plus Jakarta Sans",
   "fontshareSlug": "plus-jakarta-sans",
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Poppins",
@@ -1735,6 +1915,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Poppins",
   "fontshareSlug": "poppins",
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "f:quilon",
@@ -1753,6 +1935,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "quilon",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:ranade",
@@ -1772,6 +1956,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "ranade",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:recia",
@@ -1791,6 +1977,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "recia",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:roundo",
@@ -1811,6 +1999,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "roundo",
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "f:satoshi",
@@ -1830,6 +2020,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "satoshi",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:sentient",
@@ -1849,6 +2041,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "sentient",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:sharpie",
@@ -1868,6 +2062,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "sharpie",
   "index": 2
+ ,
+  "license": "itf"
  },
  {
   "id": "g:Sora",
@@ -1890,6 +2086,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Sora",
   "fontshareSlug": "sora",
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "g:Space Grotesk",
@@ -1909,6 +2107,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Space Grotesk",
   "fontshareSlug": "space-grotesk",
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "f:stardom",
@@ -1924,6 +2124,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "stardom",
   "index": 1
+ ,
+  "license": "itf"
  },
  {
   "id": "f:styro",
@@ -1946,6 +2148,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "styro",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:supreme",
@@ -1967,6 +2171,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "supreme",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:switzer",
@@ -1990,6 +2196,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "switzer",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "g:Syne",
@@ -2009,6 +2217,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Syne",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "f:synonym",
@@ -2029,6 +2239,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "synonym",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:tabular",
@@ -2048,6 +2260,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "tabular",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:tanker",
@@ -2063,6 +2277,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "tanker",
   "index": 1
+ ,
+  "license": "itf"
  },
  {
   "id": "f:technor",
@@ -2084,6 +2300,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "technor",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "f:trench-slab",
@@ -2103,6 +2321,8 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "trench-slab",
   "index": 3
+ ,
+  "license": "itf"
  },
  {
   "id": "g:Unbounded",
@@ -2125,6 +2345,8 @@ export const FONTS: Family[] = [
   "googleFamily": "Unbounded",
   "fontshareSlug": null,
   "index": 3
+ ,
+  "license": "ofl"
  },
  {
   "id": "f:zodiak",
@@ -2145,5 +2367,7 @@ export const FONTS: Family[] = [
   "googleFamily": null,
   "fontshareSlug": "zodiak",
   "index": 2
+ ,
+  "license": "itf"
  }
 ] as Family[];

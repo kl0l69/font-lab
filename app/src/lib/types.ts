@@ -17,6 +17,8 @@ export interface Family {
   googleFamily?: string | null;
   fontshareSlug?: string | null;
   index?: number;
+  /** ofl = مفتوح المصدر (مسموح التوزيع) · itf = ITF Free Font (مش مسموح) */
+  license?: 'ofl' | 'itf';
 }
 
 /** خط أضافه المستخدم: الملف نفسه محفوظ في IndexedDB. */
@@ -110,4 +112,7 @@ export interface FontItem {
   source: Source;
   designers: string;
   custom: boolean;
+  license: 'ofl' | 'itf';
+  slug?: string | null;
+  googleFamily?: string | null;
 }

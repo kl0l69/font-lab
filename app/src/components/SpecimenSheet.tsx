@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { FONTS } from '../data/fonts';
 import { cssSnippet, customSnippet, nearest } from '../lib/fontload';
 import { getFontFile } from '../lib/idb';
+import { downloadFontFile, licenseInfo, providerPage } from '../lib/download';
 import { loadItem } from '../lib/loadItem';
 import type { FontItem } from '../lib/types';
 import { copyText, cx, downloadFile, formatBytes } from '../lib/util';
@@ -73,6 +74,22 @@ export function SpecimenSheet({ item, onClose }: Props) {
       size="wide"
       footer={
         <>
+          {licenseInfo(item).allowsFile ? (
+            <button
+              type="button"
+              className="btn btn--primary"
+              onClick={async () => {
+                const res = await downloadFontFile(item, weight);
+                toast(res.message, res.ok ? 'ok' : 'warn');
+              }}
+            >
+              <IconDownload /> نزّل الخط ({weight})
+            </button>
+          ) : (
+            <a className="btn btn--primary" href={providerPage(item)} target="_blank" rel="noreferrer">
+              <IconDownload /> نزّل من Fontshare
+            </a>
+          )}
           <button type="button" className="btn btn--ghost" onClick={copyCss}>
             <IconCopy /> نسخ الكود
           </button>
@@ -168,7 +185,9 @@ export function SpecimenSheet({ item, onClose }: Props) {
             {formatBytes(state.custom.find((c) => c.id === item.id)?.sizeBytes || 0)} · محفوظ في متصفحك
           </span>
         ) : (
-          <span className="spec-note">رخصة OFL — مجاني للاستخدام التجاري</span>
+          <span className={cx('spec-note', 'license', !licenseInfo(item).allowsFile && 'license--warn')}>
+            <b>{licenseInfo(item).label}</b> · {licenseInfo(item).note}
+          </span>
         )}
       </div>
     </Modal>

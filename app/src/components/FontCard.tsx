@@ -7,7 +7,8 @@ import { cssSnippet } from '../lib/fontload';
 import { FONTS } from '../data/fonts';
 import { useStore } from '../state/store';
 import type { FontItem } from '../lib/types';
-import { IconCopy, IconEyeOff, IconHeart } from './Icons';
+import { IconCopy, IconDownload, IconEyeOff, IconHeart } from './Icons';
+import { downloadFontFile, licenseInfo, providerPage } from '../lib/download';
 
 const CAT_LABEL: Record<string, string> = {
   sans: 'سَنس',
@@ -30,6 +31,7 @@ export function FontCard({ item, index, globalWeight, size, onOpen }: Props) {
   const { ref, inView } = useInView<HTMLElement>('800px 0px');
   const [ready, setReady] = useState(false);
   const [localWeight, setLocalWeight] = useState<number | null>(null);
+  const [busy, setBusy] = useState(false);
 
   const weight = useMemo(() => {
     if (localWeight) return localWeight;
@@ -91,6 +93,34 @@ export function FontCard({ item, index, globalWeight, size, onOpen }: Props) {
           ))}
         </div>
         <div className="acts">
+          {licenseInfo(item).allowsFile ? (
+            <button
+              type="button"
+              className="dl"
+              title={`نزّل ملف ${item.name} بوزن ${weight} (woff2)`}
+              disabled={busy}
+              onClick={async () => {
+                setBusy(true);
+                const res = await downloadFontFile(item, weight);
+                setBusy(false);
+                toast(res.message, res.ok ? 'ok' : 'warn');
+              }}
+            >
+              <IconDownload />
+              <span>{busy ? '…' : 'نزّل'}</span>
+            </button>
+          ) : (
+            <a
+              className="dl dl--out"
+              href={providerPage(item)}
+              target="_blank"
+              rel="noreferrer"
+              title={licenseInfo(item).note}
+            >
+              <IconDownload />
+              <span>من المزوّد</span>
+            </a>
+          )}
           <button
             type="button"
             className={cx('act', isFav && 'is-on')}

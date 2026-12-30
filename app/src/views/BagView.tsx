@@ -1,6 +1,7 @@
 import { useMemo, useRef, useState } from 'react';
 import { IconCopy, IconDownload, IconEye, IconEyeOff, IconHeart, IconPlus, IconTrash, IconUpload } from '../components/Icons';
 import { Modal } from '../components/Modal';
+import { downloadFontFile, licenseInfo } from '../lib/download';
 import { getFontFile, putFontFile, clearFontFiles } from '../lib/idb';
 import type { AppState, CustomFont, FontItem } from '../lib/types';
 import { copyText, cx, downloadFile, formatBytes, formatDate } from '../lib/util';
@@ -236,6 +237,19 @@ export function BagView({ onAddFont, onOpenFont }: Props) {
                 >
                   {isHidden ? <IconEye /> : <IconEyeOff />}
                 </button>
+                {licenseInfo(item).allowsFile ? (
+                  <button
+                    type="button"
+                    className="icon-btn"
+                    title={`نزّل ${item.name} (woff2)`}
+                    onClick={async () => {
+                      const res = await downloadFontFile(item, item.weights[0]);
+                      toast(res.message, res.ok ? 'ok' : 'warn');
+                    }}
+                  >
+                    <IconDownload />
+                  </button>
+                ) : null}
                 <button
                   type="button"
                   className="icon-btn"

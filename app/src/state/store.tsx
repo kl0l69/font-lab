@@ -122,6 +122,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       source: 'local',
       designers: 'خطك',
       custom: true,
+      license: 'ofl',
     }));
 
     const builtInItems: FontItem[] = FONTS.map((f) => ({
@@ -134,6 +135,9 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       source: f.source,
       designers: f.designers,
       custom: false,
+      license: f.license ?? 'ofl',
+      slug: f.fontshareSlug,
+      googleFamily: f.googleFamily,
     }));
 
     const items = [...customItems, ...builtInItems];

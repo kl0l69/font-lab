@@ -1039,6 +1039,56 @@ input[type='range']::-webkit-slider-thumb {
   padding: 20px 0;
 }
 
+.dl {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 26px;
+  padding: 0 8px;
+  border-radius: 7px;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  color: var(--ink-2);
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.dl svg {
+  width: 13px;
+  height: 13px;
+}
+
+.dl:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.dl:disabled {
+  opacity: 0.5;
+  cursor: progress;
+}
+
+.dl--out {
+  border-style: dashed;
+}
+
+.license {
+  text-align: start;
+  line-height: 1.5;
+}
+
+.license b {
+  color: var(--ink-2);
+  font-weight: 600;
+}
+
+.license--warn {
+  color: var(--color-warn, var(--bad));
+}
+
 /* ---------- المودالات ---------- */
 
 .modal-root {
