@@ -1,0 +1,2 @@
+The React source lives on the `source` branch.
+This branch publishes the built site only (index.html, assets/, icons/, manifest.webmanifest, sw.js).
