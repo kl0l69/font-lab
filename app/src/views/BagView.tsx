@@ -280,17 +280,17 @@ export function BagView({ onAddFont, onOpenFont }: Props) {
       {!rows.length ? <p className="empty-line">مفيش حاجة هنا لسه.</p> : null}
 
       <section className="backup">
-        <h2>نسخة احتياطية</h2>
+        <h2>نسخة احتياطية من حقيبتك</h2>
         <p className="hint">
-          الحقيبة كلها — خطوطك ولوحاتك وأزواجك وإعداداتك — محفوظة في المتصفح ده. خد نسخة قبل ما تمسح بيانات المتصفح،
-          وتقدر ترجّعها على أي جهاز.
+          حقيبتك (خطوطك ولوحاتك وأزواجك ومشروعك) محفوظة في المتصفح ده لوحده. لو غيّرت جهاز أو مسحت بيانات المتصفح،
+          احفظ نسخة هنا وارجّعها على الجهاز التاني — النسخة دي ملف واحد، مش محتاج تفتحه أو تقرا حاجة فيه.
         </p>
         <div className="backup-acts">
           <button type="button" className="btn btn--ghost" onClick={exportBag}>
-            <IconDownload /> نزّل نسخة (JSON)
+            <IconDownload /> احفظ نسخة على جهازك
           </button>
           <button type="button" className="btn btn--ghost" onClick={() => importRef.current?.click()}>
-            <IconUpload /> رجّع من ملف
+            <IconUpload /> استرجع من نسخة
           </button>
           <input
             ref={importRef}

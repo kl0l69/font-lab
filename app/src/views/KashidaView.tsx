@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { FontPicker } from '../components/FontPicker';
 import { IconCopy, IconDownload, IconSparkles, IconTrash } from '../components/Icons';
 import { nearest } from '../lib/fontload';
@@ -25,6 +25,11 @@ export function KashidaView() {
   const [justifyLast, setJustifyLast] = useStickyState<boolean>('fontlab.kashida.last', false);
   const [preferMiddle, setPreferMiddle] = useStickyState<boolean>('fontlab.kashida.middle', true);
   const [ready, setReady] = useState(0);
+  const viewportRef = useRef<HTMLDivElement | null>(null);
+  const stageRef = useRef<HTMLDivElement | null>(null);
+  const [avail, setAvail] = useState(0);
+  const [stageH, setStageH] = useState(0);
+  const autoFit = useRef(false);
 
   const item = itemById(fontId);
   const weight = nearest(item?.weights || [400], 400);
@@ -43,6 +48,25 @@ export function KashidaView() {
       alive = false;
     };
   }, [item, weight, size]);
+
+  // عرض المتاح للمعاينة + ضبط تلقائي للعرض على الشاشات الصغيرة
+  useEffect(() => {
+    const el = viewportRef.current;
+    if (!el) return;
+    const update = () => setAvail(el.clientWidth);
+    update();
+    const ro = new ResizeObserver(update);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (autoFit.current || !avail) return;
+    autoFit.current = true;
+    if (avail < 560 && width > avail - 60) {
+      setWidth(Math.max(240, Math.floor(avail - 90)));
+    }
+  }, [avail, width, setWidth]);
 
   const ctxRef = useRef<CanvasRenderingContext2D | null>(null);
 
@@ -84,6 +108,18 @@ export function KashidaView() {
 
   const stretched = result.lines.filter((l) => l.kashidas > 0).length;
   const targetPx = Math.round(result.target);
+  const stageWidth = targetPx + 82;
+  const scale = avail > 0 && stageWidth > avail ? avail / stageWidth : 1;
+
+  useLayoutEffect(() => {
+    const el = stageRef.current;
+    if (!el) return;
+    const measureH = () => setStageH(el.offsetHeight);
+    measureH();
+    const ro = new ResizeObserver(measureH);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [result.lines.length, size, targetPx]);
 
   return (
     <div className="view">
@@ -259,8 +295,17 @@ export function KashidaView() {
                 <span>العرض المستهدف</span>
                 <b>{targetPx}px</b>
               </div>
-              <div className="kashida-scroll">
-                <div className="kashida-stage" style={{ width: `calc(${Math.max(result.target, 120)}px + 82px)` }}>
+              <div
+                className="kashida-viewport"
+                ref={viewportRef}
+                style={{ height: stageH ? Math.round(stageH * scale) : undefined }}
+              >
+                <div
+                  className="kashida-scaler"
+                  ref={stageRef}
+                  style={{ width: stageWidth, transform: `scale(${scale})`, transformOrigin: 'top right' }}
+                >
+                <div className="kashida-stage" style={{ width: stageWidth }}>
                 {result.lines.map((line, i) => {
                   const short = line.target > 0 && line.width < line.target - 1.5;
                   return (
@@ -283,10 +328,13 @@ export function KashidaView() {
                   );
                   })}
                 </div>
+                </div>
               </div>
-              <p className="hint">
-                المعاينة بمقاس ١:١ — لو العرض أكبر من الشاشة اسحب المعاينة أفقيًا.
-              </p>
+              {scale < 0.995 ? (
+                <p className="zoom-note">معاينة مصغّرة {Math.round(scale * 100)}% من المقاس الحقيقي ({targetPx}px)</p>
+              ) : (
+                <p className="hint">المعاينة بالمقاس الحقيقي ١:١.</p>
+              )}
               <p className="hint">
                 الرقم جنب كل سطر هو عرضه الفعلي وعدد الكشائد فيه. السطور اللي ماقدرتش توصل للعرض بتظهر باهتة — ده
                 بيحصل لما مواضع الكشيدة في السطر تبقى قليلة.

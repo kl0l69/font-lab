@@ -1,9 +1,9 @@
 import { FontPicker } from '../components/FontPicker';
-import { IconCopy, IconDownload } from '../components/Icons';
-import { buildCss, buildJson, scaleSteps } from '../lib/export';
+import { IconDownload } from '../components/Icons';
+import { scaleSteps } from '../lib/export';
 import { nearest } from '../lib/fontload';
 import { useFontLoad } from '../lib/useFontLoad';
-import { copyText, downloadFile, slugify } from '../lib/util';
+import { exportSummaryImage } from '../lib/image';
 import { useStore } from '../state/store';
 
 export function ProjectView() {
@@ -18,8 +18,6 @@ export function ProjectView() {
   useFontLoad(body, [nearest(body?.weights || [400], 400)]);
 
   const steps = scale ? scaleSteps(scale.base, scale.ratio, scale.steps) : scaleSteps(16, 1.25, 7);
-  const css = buildCss({ project, heading, body, palette, scale });
-  const json = buildJson({ project, heading, body, palette, scale });
 
   return (
     <div className="view">
@@ -27,7 +25,7 @@ export function ProjectView() {
         <div>
           <p className="eyebrow">حقيبة المصمم</p>
           <h1>المشروع</h1>
-          <p className="lede">اجمع اختياراتك — خطوط، لوحة، مقاسات — في نظام واحد، وشوفه حيّ، وصدّره كود جاهز.</p>
+          <p className="lede">اجمع اختياراتك — خطوط، لوحة، مقاسات — في نظام واحد، وشوفه حيّ، ونزّله صورة جاهزة للمشاركة.</p>
         </div>
       </header>
 
@@ -79,23 +77,19 @@ export function ProjectView() {
             <button
               type="button"
               className="btn btn--primary"
-              onClick={async () => toast((await copyText(css)) ? 'اتنسخ كود المشروع' : 'مش قادر أنسخ')}
+              onClick={async () => {
+                await exportSummaryImage({
+                  name: project.name,
+                  tagline: project.tagline,
+                  headingFamily: heading?.family,
+                  bodyFamily: body?.family,
+                  palette,
+                  steps: steps.map((s) => ({ name: s.name, px: Math.round(s.px) })),
+                });
+                toast('الملخص اتنزّل كصورة');
+              }}
             >
-              <IconCopy /> انسخ CSS
-            </button>
-            <button
-              type="button"
-              className="btn btn--ghost"
-              onClick={() => downloadFile(`${slugify(project.name)}-tokens.css`, css, 'text/css')}
-            >
-              <IconDownload /> نزّل CSS
-            </button>
-            <button
-              type="button"
-              className="btn btn--ghost"
-              onClick={() => downloadFile(`${slugify(project.name)}-kit.json`, json, 'application/json')}
-            >
-              <IconDownload /> نزّل JSON
+              <IconDownload /> نزّل الملخص (PNG)
             </button>
           </div>
         </section>
@@ -149,11 +143,6 @@ export function ProjectView() {
               </div>
             ) : null}
           </div>
-
-          <details className="code-details">
-            <summary>الكود المولّد</summary>
-            <pre>{css}</pre>
-          </details>
         </section>
       </div>
     </div>

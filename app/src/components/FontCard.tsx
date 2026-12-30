@@ -2,12 +2,10 @@ import { useEffect, useMemo, useState } from 'react';
 import { nearest } from '../lib/fontload';
 import { useInView } from '../lib/hooks';
 import { loadItem } from '../lib/loadItem';
-import { copyText, cx } from '../lib/util';
-import { cssSnippet } from '../lib/fontload';
-import { FONTS } from '../data/fonts';
+import { cx } from '../lib/util';
 import { useStore } from '../state/store';
 import type { FontItem } from '../lib/types';
-import { IconCopy, IconDownload, IconEyeOff, IconHeart } from './Icons';
+import { IconDownload, IconEyeOff, IconHeart } from './Icons';
 import { downloadFontFile, licenseInfo, providerPage } from '../lib/download';
 
 const CAT_LABEL: Record<string, string> = {
@@ -128,18 +126,6 @@ export function FontCard({ item, index, globalWeight, size, onOpen }: Props) {
             onClick={() => toggleFavorite(item.id)}
           >
             <IconHeart />
-          </button>
-          <button
-            type="button"
-            className="act"
-            title="نسخ كود الخط"
-            onClick={async () => {
-              const fam = FONTS.find((f) => f.id === item.id);
-              const code = fam ? cssSnippet(fam, weight) : `font-family: "${item.name}";`;
-              toast((await copyText(code)) ? 'اتنسخ كود الخط' : 'مش قادر أنسخ', 'ok');
-            }}
-          >
-            <IconCopy />
           </button>
           <button
             type="button"

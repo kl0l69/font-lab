@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef } from 'react';
 import { FontCard } from '../components/FontCard';
+import { InstallButton } from '../components/InstallButton';
 import { IconEye, IconPlus, IconSearch, IconShuffle } from '../components/Icons';
 import { DEFAULT_AR, DEFAULT_LA } from '../lib/storage';
 import type { Category, FontItem } from '../lib/types';
@@ -75,6 +76,9 @@ export function LabView({ onOpenFont, onAddFont, onOpenBag }: Props) {
             <span>خطوطك</span>
           </li>
         </ul>
+        <div className="hero-install">
+          <InstallButton />
+        </div>
         {stats.hidden ? (
           <button type="button" className="hero-note" onClick={onOpenBag}>
             <IconEye /> {stats.hidden} خط مخفي — ارجعه من الحقيبة

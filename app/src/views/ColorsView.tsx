@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { IconCheck, IconCopy, IconPalette, IconPlus, IconSparkles, IconTrash, IconUpload } from '../components/Icons';
+import { IconCheck, IconDownload, IconPalette, IconPlus, IconSparkles, IconTrash, IconUpload } from '../components/Icons';
 import {
   HARMONY_LABELS,
   buildPalette,
@@ -12,6 +12,7 @@ import {
   wcag,
   type HarmonyMode,
 } from '../lib/color';
+import { exportPaletteImage } from '../lib/image';
 import { copyText, cx, formatDate } from '../lib/util';
 import { useStore } from '../state/store';
 
@@ -146,7 +147,7 @@ export function ColorsView() {
                 className="swatch"
                 style={{ background: color, color: ink }}
                 onClick={async () => toast((await copyText(color)) ? `اتنسخ ${color}` : 'مش قادر أنسخ')}
-                title="اضغط لنسخ الكود"
+                title="اضغط لنسخ كود اللون"
               >
                 <span className="swatch-hex">{color}</span>
                 <span className="swatch-ratio">{wcag(color, ink).ratio >= 4.5 ? 'AA' : 'Aa'}</span>
@@ -171,21 +172,17 @@ export function ColorsView() {
             type="button"
             className="btn btn--ghost"
             onClick={async () => {
-              const css = `:root {\n${colors.map((c, i) => `  --color-${i + 1}: ${c};`).join('\n')}\n}`;
-              toast((await copyText(css)) ? 'اتنسخ كود الألوان' : 'مش قادر أنسخ');
+              await exportPaletteImage({
+                id: 'preview',
+                name: name.trim() || 'لوحة ألوان',
+                colors,
+                mode,
+                createdAt: Date.now(),
+              });
+              toast('اللوحة اتنزّلت كصورة');
             }}
           >
-            <IconCopy /> كود CSS
-          </button>
-          <button
-            type="button"
-            className="btn btn--ghost"
-            onClick={async () => {
-              const css = `background: ${gradientFrom(colors)};`;
-              toast((await copyText(css)) ? 'اتنسخ التدرّج' : 'مش قادر أنسخ');
-            }}
-          >
-            تدرّج
+            <IconDownload /> نزّل اللوحة (PNG)
           </button>
         </div>
 

@@ -1,10 +1,9 @@
 import { useState } from 'react';
 import { FontPicker } from '../components/FontPicker';
-import { IconCopy, IconPlus, IconTrash } from '../components/Icons';
-import { pairCss } from '../lib/export';
+import { IconPlus, IconTrash } from '../components/Icons';
 import { nearest } from '../lib/fontload';
 import { useFontLoad } from '../lib/useFontLoad';
-import { copyText, formatDate } from '../lib/util';
+import { formatDate } from '../lib/util';
 import { useStore } from '../state/store';
 
 export function PairsView() {
@@ -113,17 +112,7 @@ export function PairsView() {
           >
             <IconPlus /> احفظ الزوج
           </button>
-          <button
-            type="button"
-            className="btn btn--ghost"
-            disabled={!heading || !body}
-            onClick={async () => {
-              if (!heading || !body) return;
-              toast((await copyText(pairCss(heading, body, palette))) ? 'اتنسخ كود الزوج' : 'مش قادر أنسخ');
-            }}
-          >
-            <IconCopy /> كود CSS
-          </button>
+
         </div>
       </section>
 

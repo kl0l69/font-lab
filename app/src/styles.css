@@ -59,6 +59,8 @@ html {
 
 body {
   margin: 0;
+  max-width: 100%;
+  overflow-x: hidden;
   background: var(--paper);
   color: var(--ink);
   font-family: var(--f-ui);
@@ -647,6 +649,7 @@ input[type='range']::-webkit-slider-thumb {
 }
 
 .panel {
+  min-width: 0;
   background: var(--surface);
   border: 1px solid var(--line-2);
   border-radius: var(--r);
@@ -736,6 +739,18 @@ input[type='range']::-webkit-slider-thumb {
 .stats span {
   font-size: 11.5px;
   color: var(--ink-3);
+}
+
+.hero-install {
+  display: none;
+  margin-top: 14px;
+  max-width: 300px;
+}
+
+@media (max-width: 900px) {
+  .hero-install {
+    display: block;
+  }
 }
 
 .hero-note {
@@ -2186,6 +2201,11 @@ input[type='range']::-webkit-slider-thumb {
   grid-template-columns: minmax(300px, 0.78fr) minmax(0, 1.22fr);
   gap: 16px;
   align-items: start;
+  min-width: 0;
+}
+
+.kashida-grid > * {
+  min-width: 0;
 }
 
 .kashida-input {
@@ -2248,9 +2268,24 @@ input[type='range']::-webkit-slider-thumb {
   padding-bottom: 6px;
 }
 
-.kashida-scroll {
-  overflow-x: auto;
-  padding-bottom: 4px;
+.kashida-viewport {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.kashida-scaler {
+  position: absolute;
+  top: 0;
+  inset-inline-end: 0;
+}
+
+.zoom-note {
+  font-family: var(--f-meta);
+  font-size: 11px;
+  color: var(--ink-3);
 }
 
 .kashida-stage {

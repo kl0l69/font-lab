@@ -1,5 +1,5 @@
-// بيانات خطوط الحقيبة — ١١٢ عائلة (٣٩ عربي، ٧٣ لاتيني)
-// كل عائلة مجانية للاستخدام التجاري (SIL OFL 1.1 / ITF Free Font License).
+// بيانات خطوط الحقيبة — كتالوج Google Fonts وFontshare
+// كل عائلة هنا مفتوحة الترخيص (SIL OFL 1.1 / Apache 2.0) إلا اللي عليها itf.
 import type { Family } from '../lib/types';
 
 export const FONTS: Family[] = [
@@ -24,8 +24,7 @@ export const FONTS: Family[] = [
   "designers": "Mohamed Gaber, Julieta Ulanovsky",
   "googleFamily": "Alexandria",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -41,8 +40,7 @@ export const FONTS: Family[] = [
   "designers": "SIL International",
   "googleFamily": "Alkalami",
   "fontshareSlug": null,
-  "index": 1
- ,
+  "index": 1,
   "license": "ofl"
  },
  {
@@ -61,8 +59,7 @@ export const FONTS: Family[] = [
   "designers": "Boutros Fonts, Mourad Boutros",
   "googleFamily": "Almarai",
   "fontshareSlug": null,
-  "index": 2
- ,
+  "index": 2,
   "license": "ofl"
  },
  {
@@ -84,8 +81,7 @@ export const FONTS: Family[] = [
   "designers": "Yazeed Omar",
   "googleFamily": "Alyamama",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -102,8 +98,7 @@ export const FONTS: Family[] = [
   "designers": "Khaled Hosny, Sebastian Kosch",
   "googleFamily": "Amiri",
   "fontshareSlug": null,
-  "index": 2
- ,
+  "index": 2,
   "license": "ofl"
  },
  {
@@ -120,9 +115,9 @@ export const FONTS: Family[] = [
   "designers": "Abdullah Aref, Khaled Hosny, Hermann Zapf",
   "googleFamily": "Aref Ruqaa",
   "fontshareSlug": null,
-  "index": 2
- ,
-  "license": "ofl"
+  "index": 2,
+  "license": "ofl",
+  "style": "رقعة"
  },
  {
   "id": "g:Aref Ruqaa Ink",
@@ -138,9 +133,9 @@ export const FONTS: Family[] = [
   "designers": "Abdullah Aref, Khaled Hosny, Hermann Zapf",
   "googleFamily": "Aref Ruqaa Ink",
   "fontshareSlug": null,
-  "index": 1
- ,
-  "license": "ofl"
+  "index": 1,
+  "license": "ofl",
+  "style": "رقعة"
  },
  {
   "id": "g:Baloo Bhaijaan 2",
@@ -159,9 +154,9 @@ export const FONTS: Family[] = [
   "designers": "Ek Type",
   "googleFamily": "Baloo Bhaijaan 2",
   "fontshareSlug": null,
-  "index": 3
- ,
-  "license": "ofl"
+  "index": 3,
+  "license": "ofl",
+  "style": "عناوين"
  },
  {
   "id": "g:Blaka",
@@ -176,9 +171,9 @@ export const FONTS: Family[] = [
   "designers": "Mohamed Gaber",
   "googleFamily": "Blaka",
   "fontshareSlug": null,
-  "index": 1
- ,
-  "license": "ofl"
+  "index": 1,
+  "license": "ofl",
+  "style": "عناوين"
  },
  {
   "id": "g:Blaka Hollow",
@@ -193,9 +188,9 @@ export const FONTS: Family[] = [
   "designers": "Mohamed Gaber",
   "googleFamily": "Blaka Hollow",
   "fontshareSlug": null,
-  "index": 1
- ,
-  "license": "ofl"
+  "index": 1,
+  "license": "ofl",
+  "style": "عناوين"
  },
  {
   "id": "g:Blaka Ink",
@@ -210,9 +205,9 @@ export const FONTS: Family[] = [
   "designers": "Mohamed Gaber",
   "googleFamily": "Blaka Ink",
   "fontshareSlug": null,
-  "index": 1
- ,
-  "license": "ofl"
+  "index": 1,
+  "license": "ofl",
+  "style": "عناوين"
  },
  {
   "id": "g:Cairo",
@@ -235,8 +230,7 @@ export const FONTS: Family[] = [
   "designers": "Mohamed Gaber, Accademia di Belle Arti di Urbino",
   "googleFamily": "Cairo",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -260,8 +254,7 @@ export const FONTS: Family[] = [
   "designers": "Mohamed Gaber, Accademia di Belle Arti di Urbino",
   "googleFamily": "Cairo Play",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -283,8 +276,7 @@ export const FONTS: Family[] = [
   "designers": "Eduardo Tunni",
   "googleFamily": "Changa",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -303,8 +295,7 @@ export const FONTS: Family[] = [
   "designers": "Mohamed Gaber, Jovanny Lemonad",
   "googleFamily": "El Messiri",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -320,8 +311,7 @@ export const FONTS: Family[] = [
   "designers": "Borna Izadpanah, Fiona Ross, Alice Savoie, Simon Cozens",
   "googleFamily": "Gulzar",
   "fontshareSlug": null,
-  "index": 1
- ,
+  "index": 1,
   "license": "ofl"
  },
  {
@@ -340,8 +330,7 @@ export const FONTS: Family[] = [
   "designers": "SIL International",
   "googleFamily": "Harmattan",
   "fontshareSlug": null,
-  "index": 1
- ,
+  "index": 1,
   "license": "ofl"
  },
  {
@@ -363,8 +352,7 @@ export const FONTS: Family[] = [
   "designers": "Mike Abbink, Bold Monday, Khajag Apelian, Wael Morcos",
   "googleFamily": "IBM Plex Sans Arabic",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -380,9 +368,9 @@ export const FONTS: Family[] = [
   "designers": "KB Studio",
   "googleFamily": "Jomhuria",
   "fontshareSlug": null,
-  "index": 1
- ,
-  "license": "ofl"
+  "index": 1,
+  "license": "ofl",
+  "style": "عناوين"
  },
  {
   "id": "g:Katibeh",
@@ -397,9 +385,9 @@ export const FONTS: Family[] = [
   "designers": "KB Studio",
   "googleFamily": "Katibeh",
   "fontshareSlug": null,
-  "index": 1
- ,
-  "license": "ofl"
+  "index": 1,
+  "license": "ofl",
+  "style": "عناوين"
  },
  {
   "id": "g:Kufam",
@@ -419,8 +407,7 @@ export const FONTS: Family[] = [
   "designers": "Original Type, Wael Morcos, Artur Schmal",
   "googleFamily": "Kufam",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -436,8 +423,7 @@ export const FONTS: Family[] = [
   "designers": "Borna Izadpanah",
   "googleFamily": "Lalezar",
   "fontshareSlug": null,
-  "index": 1
- ,
+  "index": 1,
   "license": "ofl"
  },
  {
@@ -457,9 +443,9 @@ export const FONTS: Family[] = [
   "designers": "Mohamed Gaber, Eduardo Tunni",
   "googleFamily": "Lemonada",
   "fontshareSlug": null,
-  "index": 3
- ,
-  "license": "ofl"
+  "index": 3,
+  "license": "ofl",
+  "style": "عناوين"
  },
  {
   "id": "g:Mada",
@@ -481,8 +467,7 @@ export const FONTS: Family[] = [
   "designers": "Khaled Hosny, Paul D. Hunt",
   "googleFamily": "Mada",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -502,9 +487,9 @@ export const FONTS: Family[] = [
   "designers": "Nur Syamsi, Bustanul Arifin",
   "googleFamily": "Marhey",
   "fontshareSlug": null,
-  "index": 3
- ,
-  "license": "ofl"
+  "index": 3,
+  "license": "ofl",
+  "style": "عناوين"
  },
  {
   "id": "g:Markazi Text",
@@ -522,8 +507,7 @@ export const FONTS: Family[] = [
   "designers": "Borna Izadpanah, Florian Runge, Fiona Ross",
   "googleFamily": "Markazi Text",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -542,8 +526,7 @@ export const FONTS: Family[] = [
   "designers": "KB Studio",
   "googleFamily": "Mirza",
   "fontshareSlug": null,
-  "index": 1
- ,
+  "index": 1,
   "license": "ofl"
  },
  {
@@ -567,9 +550,9 @@ export const FONTS: Family[] = [
   "designers": "Google",
   "googleFamily": "Noto Kufi Arabic",
   "fontshareSlug": null,
-  "index": 3
- ,
-  "license": "ofl"
+  "index": 3,
+  "license": "ofl",
+  "style": "كوفي"
  },
  {
   "id": "g:Noto Naskh Arabic",
@@ -587,9 +570,9 @@ export const FONTS: Family[] = [
   "designers": "Google",
   "googleFamily": "Noto Naskh Arabic",
   "fontshareSlug": null,
-  "index": 3
- ,
-  "license": "ofl"
+  "index": 3,
+  "license": "ofl",
+  "style": "نسخ"
  },
  {
   "id": "g:Noto Sans Arabic",
@@ -612,8 +595,7 @@ export const FONTS: Family[] = [
   "designers": "Google",
   "googleFamily": "Noto Sans Arabic",
   "fontshareSlug": null,
-  "index": 6
- ,
+  "index": 6,
   "license": "ofl"
  },
  {
@@ -629,8 +611,7 @@ export const FONTS: Family[] = [
   "designers": "Khaled Hosny",
   "googleFamily": "Qahiri",
   "fontshareSlug": null,
-  "index": 1
- ,
+  "index": 1,
   "license": "ofl"
  },
  {
@@ -646,9 +627,9 @@ export const FONTS: Family[] = [
   "designers": "Zeynep Akay",
   "googleFamily": "Rakkas",
   "fontshareSlug": null,
-  "index": 1
- ,
-  "license": "ofl"
+  "index": 1,
+  "license": "ofl",
+  "style": "عناوين"
  },
  {
   "id": "g:Readex Pro",
@@ -668,8 +649,7 @@ export const FONTS: Family[] = [
   "designers": "Thomas Jockin, Nadine Chahine, Bonnie Shaver-Troup, Santiago Orozco, Héctor Gómez",
   "googleFamily": "Readex Pro",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -688,9 +668,9 @@ export const FONTS: Family[] = [
   "designers": "Khaled Hosny, Santiago Orozco",
   "googleFamily": "Reem Kufi",
   "fontshareSlug": null,
-  "index": 3
- ,
-  "license": "ofl"
+  "index": 3,
+  "license": "ofl",
+  "style": "كوفي"
  },
  {
   "id": "g:Reem Kufi Fun",
@@ -708,9 +688,9 @@ export const FONTS: Family[] = [
   "designers": "Khaled Hosny, Santiago Orozco",
   "googleFamily": "Reem Kufi Fun",
   "fontshareSlug": null,
-  "index": 3
- ,
-  "license": "ofl"
+  "index": 3,
+  "license": "ofl",
+  "style": "كوفي"
  },
  {
   "id": "g:Rubik",
@@ -731,8 +711,7 @@ export const FONTS: Family[] = [
   "designers": "Hubert and Fischer, Meir Sadan, Cyreal, Daniel Grumer, Omaima Dajani",
   "googleFamily": "Rubik",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -751,8 +730,7 @@ export const FONTS: Family[] = [
   "designers": "SIL International",
   "googleFamily": "Scheherazade New",
   "fontshareSlug": null,
-  "index": 1
- ,
+  "index": 1,
   "license": "ofl"
  },
  {
@@ -774,8 +752,7 @@ export const FONTS: Family[] = [
   "designers": "Boutros Fonts, Mourad Boutros, Soulaf Khalifeh",
   "googleFamily": "Tajawal",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -791,9 +768,9 @@ export const FONTS: Family[] = [
   "designers": "AbdElmomen Kadhim (blueMix)",
   "googleFamily": "Vibes",
   "fontshareSlug": null,
-  "index": 1
- ,
-  "license": "ofl"
+  "index": 1,
+  "license": "ofl",
+  "style": "عناوين"
  },
  {
   "id": "f:alpino",
@@ -813,8 +790,7 @@ export const FONTS: Family[] = [
   "designers": "Alisa Nowak, Jérémie Hornus",
   "googleFamily": null,
   "fontshareSlug": "alpino",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -833,8 +809,7 @@ export const FONTS: Family[] = [
   "designers": "Joana Correia",
   "googleFamily": null,
   "fontshareSlug": "amulya",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -850,8 +825,7 @@ export const FONTS: Family[] = [
   "designers": "Vernon Adams",
   "googleFamily": "Anton",
   "fontshareSlug": "anton",
-  "index": 1
- ,
+  "index": 1,
   "license": "ofl"
  },
  {
@@ -875,8 +849,7 @@ export const FONTS: Family[] = [
   "designers": "Omnibus-Type",
   "googleFamily": "Archivo",
   "fontshareSlug": "archivo",
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -894,8 +867,7 @@ export const FONTS: Family[] = [
   "designers": "Frode Helland",
   "googleFamily": null,
   "fontshareSlug": "array",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -916,8 +888,7 @@ export const FONTS: Family[] = [
   "designers": "Satya Rajpurohit",
   "googleFamily": null,
   "fontshareSlug": "author",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -933,8 +904,7 @@ export const FONTS: Family[] = [
   "designers": "Ryoichi Tsunekawa",
   "googleFamily": "Bebas Neue",
   "fontshareSlug": "bebas-neue",
-  "index": 1
- ,
+  "index": 1,
   "license": "ofl"
  },
  {
@@ -954,8 +924,7 @@ export const FONTS: Family[] = [
   "designers": "Jérémie Hornus, Théo Guillard, Morgane Pambrun, Alisa Nowak, Joachim Vu",
   "googleFamily": null,
   "fontshareSlug": "bespoke-sans",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -975,8 +944,7 @@ export const FONTS: Family[] = [
   "designers": "Jeremie Hornus, Theo Guillard, Morgane Pambrun, Alisa Nowak, Joachim Vu",
   "googleFamily": null,
   "fontshareSlug": "bespoke-serif",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -999,8 +967,7 @@ export const FONTS: Family[] = [
   "designers": "Arya Purohit, Barbara Bigosinska",
   "googleFamily": null,
   "fontshareSlug": "bevellier",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1021,8 +988,7 @@ export const FONTS: Family[] = [
   "designers": "Owen Earl",
   "googleFamily": "Bodoni Moda",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -1042,8 +1008,7 @@ export const FONTS: Family[] = [
   "designers": "Barbara Bigosinska",
   "googleFamily": null,
   "fontshareSlug": "bonny",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1064,8 +1029,7 @@ export const FONTS: Family[] = [
   "designers": "Barbara Bigosinska",
   "googleFamily": null,
   "fontshareSlug": "boska",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1087,8 +1051,7 @@ export const FONTS: Family[] = [
   "designers": "Mathieu Triay",
   "googleFamily": "Bricolage Grotesque",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -1106,8 +1069,7 @@ export const FONTS: Family[] = [
   "designers": "Diana Ovezea & Sabina Chipară",
   "googleFamily": null,
   "fontshareSlug": "britney",
-  "index": 2
- ,
+  "index": 2,
   "license": "itf"
  },
  {
@@ -1130,8 +1092,7 @@ export const FONTS: Family[] = [
   "designers": "ITF",
   "googleFamily": null,
   "fontshareSlug": "cabinet-grotesk",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1152,8 +1113,7 @@ export const FONTS: Family[] = [
   "designers": "Manushi Parikh",
   "googleFamily": null,
   "fontshareSlug": "chillax",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1173,8 +1133,7 @@ export const FONTS: Family[] = [
   "designers": "Rafał Buchner",
   "googleFamily": null,
   "fontshareSlug": "chubbo",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1195,8 +1154,7 @@ export const FONTS: Family[] = [
   "designers": "Indian Type Foundry",
   "googleFamily": null,
   "fontshareSlug": "clash-display",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1217,8 +1175,7 @@ export const FONTS: Family[] = [
   "designers": "Indian Type Foundry",
   "googleFamily": null,
   "fontshareSlug": "clash-grotesk",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1243,8 +1200,7 @@ export const FONTS: Family[] = [
   "designers": "Colophon Foundry",
   "googleFamily": "DM Sans",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -1264,8 +1220,7 @@ export const FONTS: Family[] = [
   "designers": "Nikhil Ranganathan",
   "googleFamily": null,
   "fontshareSlug": "erode",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1286,8 +1241,7 @@ export const FONTS: Family[] = [
   "designers": "Alisa Nowak",
   "googleFamily": null,
   "fontshareSlug": "excon",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1306,8 +1260,7 @@ export const FONTS: Family[] = [
   "designers": "Lukas Schneider",
   "googleFamily": null,
   "fontshareSlug": "expose",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1326,8 +1279,7 @@ export const FONTS: Family[] = [
   "designers": "Familjen STHLM AB",
   "googleFamily": "Familjen Grotesk",
   "fontshareSlug": "familjen-grotesk",
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -1349,8 +1301,7 @@ export const FONTS: Family[] = [
   "designers": "Erik Kennedy",
   "googleFamily": "Figtree",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -1374,8 +1325,7 @@ export const FONTS: Family[] = [
   "designers": "Undercase Type, Phaedra Charles, Flavia Zimbardi",
   "googleFamily": "Fraunces",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -1391,8 +1341,7 @@ export const FONTS: Family[] = [
   "designers": "Théo Guillard",
   "googleFamily": null,
   "fontshareSlug": "gambarino",
-  "index": 1
- ,
+  "index": 1,
   "license": "itf"
  },
  {
@@ -1412,8 +1361,7 @@ export const FONTS: Family[] = [
   "designers": "Paul Troppmar",
   "googleFamily": null,
   "fontshareSlug": "gambetta",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1437,8 +1385,7 @@ export const FONTS: Family[] = [
   "designers": "Andrés Briganti, Mateo Zaragoza, Guillermo Rauch, Evil Rabbit, José Rago, Facundo Santana",
   "googleFamily": "Geist",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -1459,8 +1406,7 @@ export const FONTS: Family[] = [
   "designers": "Frode Helland",
   "googleFamily": null,
   "fontshareSlug": "general-sans",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1480,8 +1426,7 @@ export const FONTS: Family[] = [
   "designers": "Gaetan Baehr",
   "googleFamily": null,
   "fontshareSlug": "hoover",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1500,8 +1445,7 @@ export const FONTS: Family[] = [
   "designers": "Rodrigo Fuenzalida, Jordan Egstad",
   "googleFamily": "Instrument Sans",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -1517,8 +1461,7 @@ export const FONTS: Family[] = [
   "designers": "Rodrigo Fuenzalida, Jordan Egstad",
   "googleFamily": "Instrument Serif",
   "fontshareSlug": null,
-  "index": 1
- ,
+  "index": 1,
   "license": "ofl"
  },
  {
@@ -1542,8 +1485,7 @@ export const FONTS: Family[] = [
   "designers": "Rasmus Andersson",
   "googleFamily": "Inter",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -1559,8 +1501,7 @@ export const FONTS: Family[] = [
   "designers": "Rocky Malaviya",
   "googleFamily": null,
   "fontshareSlug": "kihim",
-  "index": 1
- ,
+  "index": 1,
   "license": "itf"
  },
  {
@@ -1576,8 +1517,7 @@ export const FONTS: Family[] = [
   "designers": "Jean-Baptiste Morizot",
   "googleFamily": null,
   "fontshareSlug": "kola",
-  "index": 1
- ,
+  "index": 1,
   "license": "itf"
  },
  {
@@ -1599,8 +1539,7 @@ export const FONTS: Family[] = [
   "designers": "Mikhail Sharanda",
   "googleFamily": "Manrope",
   "fontshareSlug": "manrope",
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -1620,8 +1559,7 @@ export const FONTS: Family[] = [
   "designers": "Shaily Patel",
   "googleFamily": null,
   "fontshareSlug": "melodrama",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1645,8 +1583,7 @@ export const FONTS: Family[] = [
   "designers": "Julieta Ulanovsky, Sol Matas, Juan Pablo del Peral, Jacques Le Bailly",
   "googleFamily": "Montserrat",
   "fontshareSlug": "montserrat",
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -1665,8 +1602,7 @@ export const FONTS: Family[] = [
   "designers": "Jitka Janečková",
   "googleFamily": null,
   "fontshareSlug": "neco",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1686,8 +1622,7 @@ export const FONTS: Family[] = [
   "designers": "Julie Soudanne, Jérémie Hornus",
   "googleFamily": null,
   "fontshareSlug": "new-title",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1707,8 +1642,7 @@ export const FONTS: Family[] = [
   "designers": "Manushi Parikh",
   "googleFamily": null,
   "fontshareSlug": "nippo",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1732,8 +1666,7 @@ export const FONTS: Family[] = [
   "designers": "Dmitri Voloshin, Andrey Kudryavtsev",
   "googleFamily": "Onest",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -1754,8 +1687,7 @@ export const FONTS: Family[] = [
   "designers": "Vernon Adams, Kalapi Gajjar, Cyreal",
   "googleFamily": "Oswald",
   "fontshareSlug": "oswald",
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -1779,8 +1711,7 @@ export const FONTS: Family[] = [
   "designers": "Smartsheet Inc, Rodrigo Fuenzalida",
   "googleFamily": "Outfit",
   "fontshareSlug": "outfit",
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -1802,8 +1733,7 @@ export const FONTS: Family[] = [
   "designers": "Barbara Bigosinska, Hitesh Malaviya",
   "googleFamily": null,
   "fontshareSlug": "panchang",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1823,8 +1753,7 @@ export const FONTS: Family[] = [
   "designers": "Satya Rajpurohit",
   "googleFamily": null,
   "fontshareSlug": "pilcrow-rounded",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1845,8 +1774,7 @@ export const FONTS: Family[] = [
   "designers": "Claus Eggers Sørensen",
   "googleFamily": "Playfair Display",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -1866,8 +1794,7 @@ export const FONTS: Family[] = [
   "designers": "Inga Plönnigs",
   "googleFamily": null,
   "fontshareSlug": "plein",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1889,8 +1816,7 @@ export const FONTS: Family[] = [
   "designers": "Tokotype",
   "googleFamily": "Plus Jakarta Sans",
   "fontshareSlug": "plus-jakarta-sans",
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -1914,8 +1840,7 @@ export const FONTS: Family[] = [
   "designers": "Indian Type Foundry, Jonny Pinhorn, Ninad Kale",
   "googleFamily": "Poppins",
   "fontshareSlug": "poppins",
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -1934,8 +1859,7 @@ export const FONTS: Family[] = [
   "designers": "Jonny Pinhorn",
   "googleFamily": null,
   "fontshareSlug": "quilon",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1955,8 +1879,7 @@ export const FONTS: Family[] = [
   "designers": "Easha Ranade, Indian Type Foundry",
   "googleFamily": null,
   "fontshareSlug": "ranade",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1976,8 +1899,7 @@ export const FONTS: Family[] = [
   "designers": "Carlos de Toro",
   "googleFamily": null,
   "fontshareSlug": "recia",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -1998,8 +1920,7 @@ export const FONTS: Family[] = [
   "designers": "Indian Type Foundry",
   "googleFamily": null,
   "fontshareSlug": "roundo",
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -2019,8 +1940,7 @@ export const FONTS: Family[] = [
   "designers": "Deni Anggara",
   "googleFamily": null,
   "fontshareSlug": "satoshi",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -2040,8 +1960,7 @@ export const FONTS: Family[] = [
   "designers": "Noopur Choksi",
   "googleFamily": null,
   "fontshareSlug": "sentient",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -2061,8 +1980,7 @@ export const FONTS: Family[] = [
   "designers": "Théo Guillard",
   "googleFamily": null,
   "fontshareSlug": "sharpie",
-  "index": 2
- ,
+  "index": 2,
   "license": "itf"
  },
  {
@@ -2085,8 +2003,7 @@ export const FONTS: Family[] = [
   "designers": "Jonathan Barnbrook, Julián Moncada",
   "googleFamily": "Sora",
   "fontshareSlug": "sora",
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -2106,8 +2023,7 @@ export const FONTS: Family[] = [
   "designers": "Florian Karsten",
   "googleFamily": "Space Grotesk",
   "fontshareSlug": "space-grotesk",
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -2123,8 +2039,7 @@ export const FONTS: Family[] = [
   "designers": "Indian Type Foundry",
   "googleFamily": null,
   "fontshareSlug": "stardom",
-  "index": 1
- ,
+  "index": 1,
   "license": "itf"
  },
  {
@@ -2147,8 +2062,7 @@ export const FONTS: Family[] = [
   "designers": "Aarya Purohit, Indian Type Foundry",
   "googleFamily": null,
   "fontshareSlug": "styro",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -2170,8 +2084,7 @@ export const FONTS: Family[] = [
   "designers": "Jérémie Hornus, Ilya Naumoff",
   "googleFamily": null,
   "fontshareSlug": "supreme",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -2195,8 +2108,7 @@ export const FONTS: Family[] = [
   "designers": "Jérémie Hornus",
   "googleFamily": null,
   "fontshareSlug": "switzer",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -2216,8 +2128,7 @@ export const FONTS: Family[] = [
   "designers": "Bonjour Monde, Lucas Descroix, George Triantafyllakos",
   "googleFamily": "Syne",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -2238,8 +2149,7 @@ export const FONTS: Family[] = [
   "designers": "Hugo Dumont",
   "googleFamily": null,
   "fontshareSlug": "synonym",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -2259,8 +2169,7 @@ export const FONTS: Family[] = [
   "designers": "Jérémie Hornus, Julie Soudanne",
   "googleFamily": null,
   "fontshareSlug": "tabular",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -2276,8 +2185,7 @@ export const FONTS: Family[] = [
   "designers": "Ruosi Huang",
   "googleFamily": null,
   "fontshareSlug": "tanker",
-  "index": 1
- ,
+  "index": 1,
   "license": "itf"
  },
  {
@@ -2299,8 +2207,7 @@ export const FONTS: Family[] = [
   "designers": "Jean-Baptiste Morizot",
   "googleFamily": null,
   "fontshareSlug": "technor",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -2320,8 +2227,7 @@ export const FONTS: Family[] = [
   "designers": "Shiva Nallaperumal",
   "googleFamily": null,
   "fontshareSlug": "trench-slab",
-  "index": 3
- ,
+  "index": 3,
   "license": "itf"
  },
  {
@@ -2344,8 +2250,7 @@ export const FONTS: Family[] = [
   "designers": "NaN",
   "googleFamily": "Unbounded",
   "fontshareSlug": null,
-  "index": 3
- ,
+  "index": 3,
   "license": "ofl"
  },
  {
@@ -2366,8 +2271,363 @@ export const FONTS: Family[] = [
   "designers": "Jérémie Hornus, Gaetan Baehr, Jean-Baptiste Morizot, Alisa Nowak, Theo Guillard",
   "googleFamily": null,
   "fontshareSlug": "zodiak",
-  "index": 2
- ,
+  "index": 2,
   "license": "itf"
+ },
+ {
+  "id": "g:Alan Sans",
+  "name": "Alan Sans",
+  "family": "Alan Sans",
+  "source": "google",
+  "script": "arabic",
+  "category": "sans",
+  "weights": [
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ],
+  "designers": "Raphaël Ronot, Samar Zureik",
+  "googleFamily": "Alan Sans",
+  "fontshareSlug": null,
+  "index": 3,
+  "license": "ofl"
+ },
+ {
+  "id": "g:Amiri Quran",
+  "name": "Amiri Quran",
+  "family": "Amiri Quran",
+  "source": "google",
+  "script": "arabic",
+  "category": "serif",
+  "weights": [
+   400
+  ],
+  "designers": "Khaled Hosny, Sebastian Kosch",
+  "googleFamily": "Amiri Quran",
+  "fontshareSlug": null,
+  "index": 3,
+  "license": "ofl",
+  "style": "مصحفي"
+ },
+ {
+  "id": "g:Badeen Display",
+  "name": "Badeen Display",
+  "family": "Badeen Display",
+  "source": "google",
+  "script": "arabic",
+  "category": "display",
+  "weights": [
+   400
+  ],
+  "designers": "Hani Alasadi",
+  "googleFamily": "Badeen Display",
+  "fontshareSlug": null,
+  "index": 3,
+  "license": "ofl",
+  "style": "عناوين"
+ },
+ {
+  "id": "g:Beiruti",
+  "name": "Beiruti",
+  "family": "Beiruti",
+  "source": "google",
+  "script": "arabic",
+  "category": "sans",
+  "weights": [
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ],
+  "designers": "Boutros Fonts, Arlette Boutros, Volker Schnebel",
+  "googleFamily": "Beiruti",
+  "fontshareSlug": null,
+  "index": 3,
+  "license": "ofl"
+ },
+ {
+  "id": "g:Estedad",
+  "name": "Estedad",
+  "family": "Estedad",
+  "source": "google",
+  "script": "arabic",
+  "category": "sans",
+  "weights": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ],
+  "designers": "Amin Abedi, Fontamin",
+  "googleFamily": "Estedad",
+  "fontshareSlug": null,
+  "index": 3,
+  "license": "ofl"
+ },
+ {
+  "id": "g:Firjar",
+  "name": "Firjar",
+  "family": "Firjar",
+  "source": "google",
+  "script": "arabic",
+  "category": "sans",
+  "weights": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800
+  ],
+  "designers": "Yazeed Omar",
+  "googleFamily": "Firjar",
+  "fontshareSlug": null,
+  "index": 3,
+  "license": "ofl"
+ },
+ {
+  "id": "g:Fustat",
+  "name": "Fustat",
+  "family": "Fustat",
+  "source": "google",
+  "script": "arabic",
+  "category": "sans",
+  "weights": [
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800
+  ],
+  "designers": "Mohamed Gaber, Laura Garcia Mut, Khaled Hosny",
+  "googleFamily": "Fustat",
+  "fontshareSlug": null,
+  "index": 3,
+  "license": "ofl"
+ },
+ {
+  "id": "g:Handjet",
+  "name": "Handjet",
+  "family": "Handjet",
+  "source": "google",
+  "script": "arabic",
+  "category": "display",
+  "weights": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ],
+  "designers": "Rosetta, David Březina",
+  "googleFamily": "Handjet",
+  "fontshareSlug": null,
+  "index": 3,
+  "license": "ofl",
+  "style": "عناوين"
+ },
+ {
+  "id": "g:Lateef",
+  "name": "Lateef",
+  "family": "Lateef",
+  "source": "google",
+  "script": "arabic",
+  "category": "serif",
+  "weights": [
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800
+  ],
+  "designers": "SIL International",
+  "googleFamily": "Lateef",
+  "fontshareSlug": null,
+  "index": 3,
+  "license": "ofl"
+ },
+ {
+  "id": "g:Noto Nastaliq Urdu",
+  "name": "Noto Nastaliq Urdu",
+  "family": "Noto Nastaliq Urdu",
+  "source": "google",
+  "script": "arabic",
+  "category": "serif",
+  "weights": [
+   400,
+   500,
+   600,
+   700
+  ],
+  "designers": "Google",
+  "googleFamily": "Noto Nastaliq Urdu",
+  "fontshareSlug": null,
+  "index": 3,
+  "license": "ofl",
+  "style": "نستعليق"
+ },
+ {
+  "id": "g:Oi",
+  "name": "Oi",
+  "family": "Oi",
+  "source": "google",
+  "script": "arabic",
+  "category": "display",
+  "weights": [
+   400
+  ],
+  "designers": "Kostas Bartsokas",
+  "googleFamily": "Oi",
+  "fontshareSlug": null,
+  "index": 3,
+  "license": "ofl",
+  "style": "عناوين"
+ },
+ {
+  "id": "g:Parastoo",
+  "name": "Parastoo",
+  "family": "Parastoo",
+  "source": "google",
+  "script": "arabic",
+  "category": "serif",
+  "weights": [
+   400,
+   500,
+   600,
+   700
+  ],
+  "designers": "Saber Rastikerdar",
+  "googleFamily": "Parastoo",
+  "fontshareSlug": null,
+  "index": 3,
+  "license": "ofl"
+ },
+ {
+  "id": "g:Playpen Sans Arabic",
+  "name": "Playpen Sans Arabic",
+  "family": "Playpen Sans Arabic",
+  "source": "google",
+  "script": "arabic",
+  "category": "script",
+  "weights": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800
+  ],
+  "designers": "TypeTogether, Azza Alameddine, Laura Meseguer, Veronika Burian, José Scaglione",
+  "googleFamily": "Playpen Sans Arabic",
+  "fontshareSlug": null,
+  "index": 3,
+  "license": "ofl",
+  "style": "حر"
+ },
+ {
+  "id": "g:Reem Kufi Ink",
+  "name": "Reem Kufi Ink",
+  "family": "Reem Kufi Ink",
+  "source": "google",
+  "script": "arabic",
+  "category": "sans",
+  "weights": [
+   400
+  ],
+  "designers": "Khaled Hosny, Santiago Orozco",
+  "googleFamily": "Reem Kufi Ink",
+  "fontshareSlug": null,
+  "index": 3,
+  "license": "ofl",
+  "style": "كوفي"
+ },
+ {
+  "id": "g:Ruwudu",
+  "name": "Ruwudu",
+  "family": "Ruwudu",
+  "source": "google",
+  "script": "arabic",
+  "category": "serif",
+  "weights": [
+   400,
+   500,
+   600,
+   700
+  ],
+  "designers": "SIL International",
+  "googleFamily": "Ruwudu",
+  "fontshareSlug": null,
+  "index": 3,
+  "license": "ofl"
+ },
+ {
+  "id": "g:Vazirmatn",
+  "name": "Vazirmatn",
+  "family": "Vazirmatn",
+  "source": "google",
+  "script": "arabic",
+  "category": "sans",
+  "weights": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ],
+  "designers": "Saber Rastikerdar",
+  "googleFamily": "Vazirmatn",
+  "fontshareSlug": null,
+  "index": 3,
+  "license": "ofl"
+ },
+ {
+  "id": "g:Zain",
+  "name": "Zain",
+  "family": "Zain",
+  "source": "google",
+  "script": "arabic",
+  "category": "sans",
+  "weights": [
+   200,
+   300,
+   400,
+   700,
+   800,
+   900
+  ],
+  "designers": "Boutros Fonts",
+  "googleFamily": "Zain",
+  "fontshareSlug": null,
+  "index": 3,
+  "license": "ofl"
  }
 ] as Family[];

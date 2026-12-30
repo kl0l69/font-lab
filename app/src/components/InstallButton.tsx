@@ -34,7 +34,12 @@ export function InstallButton({ compact = false }: { compact?: boolean }) {
         </p>
       );
     }
-    return null;
+    return (
+      <p className="install-hint">
+        التثبيت مش متاح من المتصفح ده. من قائمة المتصفح اختار «إضافة إلى الشاشة الرئيسية» أو «تثبيت»، والموقع
+        هيتفتح بعدها كتطبيق.
+      </p>
+    );
   }
 
   return (

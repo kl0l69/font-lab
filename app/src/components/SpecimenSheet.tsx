@@ -1,13 +1,12 @@
 import { useEffect, useState } from 'react';
-import { FONTS } from '../data/fonts';
-import { cssSnippet, customSnippet, nearest } from '../lib/fontload';
+import { nearest } from '../lib/fontload';
 import { getFontFile } from '../lib/idb';
 import { downloadFontFile, licenseInfo, providerPage } from '../lib/download';
 import { loadItem } from '../lib/loadItem';
 import type { FontItem } from '../lib/types';
-import { copyText, cx, downloadFile, formatBytes } from '../lib/util';
+import { cx, downloadFile, formatBytes } from '../lib/util';
 import { useStore } from '../state/store';
-import { IconCopy, IconDownload, IconEyeOff, IconHeart, IconTrash } from './Icons';
+import { IconDownload, IconEyeOff, IconHeart, IconTrash } from './Icons';
 import { Modal } from './Modal';
 
 const AR_GLYPHS = 'أ ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي ء ة ى';
@@ -38,18 +37,6 @@ export function SpecimenSheet({ item, onClose }: Props) {
 
   const sample = item.script === 'arabic' ? state.lab.ar : state.lab.la;
   const isFav = state.favorites.includes(item.id);
-  const family = FONTS.find((f) => f.id === item.id);
-
-  const copyCss = async () => {
-    const code = family
-      ? cssSnippet(family, weight)
-      : customSnippet(
-          { ...item, weight, format: 'woff2', fileName: item.name, sizeBytes: 0, addedAt: 0 },
-          item.name.replace(/\s+/g, '-').toLowerCase() + '.woff2',
-        );
-    toast((await copyText(code)) ? 'اتنسخ كود الخط' : 'مش قادر أنسخ', 'ok');
-  };
-
   const download = async () => {
     const custom = state.custom.find((c) => c.id === item.id);
     if (!custom) return;
@@ -90,9 +77,6 @@ export function SpecimenSheet({ item, onClose }: Props) {
               <IconDownload /> نزّل من Fontshare
             </a>
           )}
-          <button type="button" className="btn btn--ghost" onClick={copyCss}>
-            <IconCopy /> نسخ الكود
-          </button>
           {item.custom ? (
             <>
               <button type="button" className="btn btn--ghost" onClick={download}>

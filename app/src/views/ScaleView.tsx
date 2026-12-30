@@ -1,10 +1,11 @@
 import { useMemo, useState } from 'react';
 import { FontPicker } from '../components/FontPicker';
-import { IconCopy, IconPlus, IconTrash } from '../components/Icons';
+import { IconDownload, IconPlus, IconTrash } from '../components/Icons';
 import { scaleSteps } from '../lib/export';
 import { nearest } from '../lib/fontload';
 import { useFontLoad } from '../lib/useFontLoad';
-import { copyText, cx, formatDate } from '../lib/util';
+import { exportScaleImage } from '../lib/image';
+import { cx, formatDate } from '../lib/util';
 import { useStore } from '../state/store';
 
 const RATIOS = [1.125, 1.2, 1.25, 1.333, 1.414, 1.5, 1.618];
@@ -115,11 +116,17 @@ export function ScaleView() {
             type="button"
             className="btn btn--ghost"
             onClick={async () => {
-              const css = `:root {\n${scale.map((s) => `  --text-${s.name}: ${s.rem}rem;`).join('\n')}\n}`;
-              toast((await copyText(css)) ? 'اتنسخ كود المقاسات' : 'مش قادر أنسخ');
+              await exportScaleImage({
+                title: `سلّم المقاسات · ${base}px × ${ratio}`,
+                steps: scale.map((s) => ({ name: s.name, px: Math.round(s.px) })),
+                sample: 'التصميم الجيد يُرى قبل أن يُقرأ',
+                fontFamily: item?.family,
+                weight,
+              });
+              toast('السلّم اتنزّل كصورة');
             }}
           >
-            <IconCopy /> كود CSS
+            <IconDownload /> نزّل السلّم (PNG)
           </button>
         </div>
       </section>
