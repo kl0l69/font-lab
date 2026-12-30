@@ -4,8 +4,8 @@
   "description": "جرّب ١١٢ خط عربي وإنجليزي بجملة واحدة، أضف خطوطك، وولّد لوحات ومقاسات وأزواج خطوط.",
   "lang": "ar",
   "dir": "rtl",
-  "start_url": "/font-lab/",
-  "scope": "/font-lab/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
   "orientation": "any",
@@ -14,19 +14,19 @@
   "categories": ["design", "productivity", "utilities"],
   "icons": [
     {
-      "src": "/font-lab/icons/icon-192.png",
+      "src": "./icons/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/font-lab/icons/icon-512.png",
+      "src": "./icons/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/font-lab/icons/maskable-512.png",
+      "src": "./icons/maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
@@ -35,17 +35,17 @@
   "shortcuts": [
     {
       "name": "المعمل",
-      "url": "/font-lab/#/lab",
+      "url": "./#/lab",
       "description": "جرّب كل الخطوط بجملة واحدة"
     },
     {
       "name": "الحقيبة",
-      "url": "/font-lab/#/bag",
+      "url": "./#/bag",
       "description": "أضف خطوط وامسحها"
     },
     {
       "name": "المشروع",
-      "url": "/font-lab/#/project",
+      "url": "./#/project",
       "description": "صدّر نظامك البصري"
     }
   ]

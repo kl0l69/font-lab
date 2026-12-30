@@ -1,20 +1,12 @@
-/* معمل الخطوط — service worker
-   - قشرة التطبيق تفتح أوفلاين
-   - ملفات البناء (hashed) تتخزن أول ما تتحمّل
-   - خطوط Google/Fontshare تتخزن بعد أول استخدام */
+/* معمل الخطوط — service worker (مسارات نسبية لنطاق التسجيل) */
 
-const VERSION = 'v2.0.0';
+const VERSION = 'v2.1.0';
 const SHELL = `fontlab-shell-${VERSION}`;
 const ASSETS = `fontlab-assets-${VERSION}`;
 const FONTS = `fontlab-fonts-${VERSION}`;
 
-const SHELL_URLS = [
-  '/font-lab/',
-  '/font-lab/index.html',
-  '/font-lab/manifest.webmanifest',
-  '/font-lab/icons/icon-192.png',
-  '/font-lab/icons/icon-512.png',
-];
+const scopeUrl = (path) => new URL(path, self.registration.scope).toString();
+const SHELL_URLS = ['', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'].map(scopeUrl);
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -25,10 +17,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   const keep = new Set([SHELL, ASSETS, FONTS]);
   event.waitUntil(
-    caches
-      .keys()
-      .then((keys) => Promise.all(keys.filter((k) => !keep.has(k)).map((k) => caches.delete(k))))
-      .then(() => self.clients.claim()),
+    caches.keys().then((keys) => Promise.all(keys.filter((k) => !keep.has(k)).map((k) => caches.delete(k)))).then(() => self.clients.claim()),
   );
 });
 
@@ -63,12 +52,12 @@ self.addEventListener('fetch', (event) => {
       fetch(request)
         .then((response) => {
           const copy = response.clone();
-          caches.open(SHELL).then((cache) => cache.put('/font-lab/index.html', copy));
+          caches.open(SHELL).then((cache) => cache.put(scopeUrl('index.html'), copy));
           return response;
         })
         .catch(async () => {
           const cache = await caches.open(SHELL);
-          return (await cache.match('/font-lab/index.html')) || (await cache.match('/font-lab/')) || Response.error();
+          return (await cache.match(scopeUrl('index.html'))) || (await cache.match(scopeUrl(''))) || Response.error();
         }),
     );
     return;
