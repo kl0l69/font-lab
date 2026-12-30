@@ -6,6 +6,7 @@ import {
   IconBag,
   IconCommand,
   IconFlask,
+  IconKashida,
   IconLayers,
   IconMoon,
   IconPalette,
@@ -21,6 +22,7 @@ import { cx } from './lib/util';
 import { useStore, type ViewKey } from './state/store';
 import { BagView } from './views/BagView';
 import { ColorsView } from './views/ColorsView';
+import { KashidaView } from './views/KashidaView';
 import { LabView } from './views/LabView';
 import { PairsView } from './views/PairsView';
 import { ProjectView } from './views/ProjectView';
@@ -33,6 +35,7 @@ const NAV: { key: ViewKey; label: string; sub: string; icon: Icon }[] = [
   { key: 'bag', label: 'الحقيبة', sub: 'BAG', icon: IconBag },
   { key: 'colors', label: 'الألوان', sub: 'COLOR', icon: IconPalette },
   { key: 'scale', label: 'المقاسات', sub: 'SCALE', icon: IconScale },
+  { key: 'kashida', label: 'الكشيدة', sub: 'KASHIDA', icon: IconKashida },
   { key: 'pairs', label: 'الأزواج', sub: 'PAIRS', icon: IconType },
   { key: 'project', label: 'المشروع', sub: 'PROJECT', icon: IconLayers },
 ];
@@ -85,6 +88,8 @@ export default function App() {
         return <ColorsView />;
       case 'scale':
         return <ScaleView />;
+      case 'kashida':
+        return <KashidaView />;
       case 'pairs':
         return <PairsView />;
       case 'project':

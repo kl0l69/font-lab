@@ -207,3 +207,11 @@ export const IconArrow = (p: P) => (
     <path d="M10 6l-6 6 6 6" />
   </svg>
 );
+
+export const IconKashida = (p: P) => (
+  <svg {...base(p)}>
+    <path d="M3 8h6M13 8h8" />
+    <path d="M11 8h2" strokeDasharray="1 2.4" />
+    <path d="M3 16h18" />
+  </svg>
+);

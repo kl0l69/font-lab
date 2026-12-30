@@ -24,7 +24,7 @@ import type {
   Scale,
 } from '../lib/types';
 
-export type ViewKey = 'lab' | 'bag' | 'colors' | 'scale' | 'pairs' | 'project';
+export type ViewKey = 'lab' | 'bag' | 'colors' | 'scale' | 'kashida' | 'pairs' | 'project';
 
 export interface ToastMessage {
   id: number;

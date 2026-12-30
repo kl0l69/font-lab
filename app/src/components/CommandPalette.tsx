@@ -15,6 +15,7 @@ const VIEWS: { key: ViewKey; label: string; hint: string }[] = [
   { key: 'bag', label: 'الحقيبة', hint: 'أضف وامسح وسمّي الخطوط' },
   { key: 'colors', label: 'الألوان', hint: 'لوحات وتدرجات وتباين' },
   { key: 'scale', label: 'المقاسات', hint: 'سلّم طباعة من أساس ونسبة' },
+  { key: 'kashida', label: 'الكشيدة', hint: 'سوّي السطور بالتطويل' },
   { key: 'pairs', label: 'الأزواج', hint: 'عنوان + نص' },
   { key: 'project', label: 'المشروع', hint: 'جمّع الحقيبة وصدّرها' },
 ];

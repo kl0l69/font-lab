@@ -2129,6 +2129,136 @@ input[type='range']::-webkit-slider-thumb {
   color: var(--ink-2);
 }
 
+/* ---------- الكشيدة ---------- */
+
+.kashida-grid {
+  display: grid;
+  grid-template-columns: minmax(300px, 0.78fr) minmax(0, 1.22fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.kashida-input {
+  width: 100%;
+  resize: vertical;
+  min-height: 132px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  background: var(--surface-2);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.kashida-row {
+  display: grid;
+  grid-template-columns: 1fr 100px;
+  gap: 10px;
+  align-items: end;
+}
+
+.kashida-toggles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.check {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12.5px;
+  color: var(--ink-2);
+  cursor: pointer;
+}
+
+.check input {
+  accent-color: var(--accent);
+  width: 15px;
+  height: 15px;
+}
+
+.kashida-stats {
+  display: flex;
+  gap: 10px;
+  font-family: var(--f-meta);
+  font-size: 11px;
+  color: var(--ink-3);
+  flex-wrap: wrap;
+}
+
+.kashida-ruler {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  font-family: var(--f-meta);
+  font-size: 10.5px;
+  color: var(--ink-3);
+  border-bottom: 1px dashed var(--line);
+  padding-bottom: 6px;
+}
+
+.kashida-scroll {
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.kashida-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 14px;
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-sm);
+  background: var(--surface-2);
+  overflow: hidden;
+}
+
+.kash-line {
+  display: block;
+  min-width: 0;
+  padding-bottom: 8px;
+}
+
+.kash-text {
+  display: block;
+  white-space: nowrap;
+  overflow: visible;
+  line-height: 1.9;
+  border-inline-end: 1px dashed var(--line);
+  padding-inline-end: 0;
+  flex: 0 0 auto;
+}
+
+.kash-line.is-short .kash-text {
+  opacity: 0.5;
+}
+
+.kash-meta {
+  display: block;
+  font-family: var(--f-meta);
+  font-size: 9.5px;
+  color: var(--ink-3);
+  white-space: nowrap;
+  margin-top: 2px;
+}
+
+.kashida-out {
+  white-space: pre-wrap;
+  word-break: break-word;
+  direction: rtl;
+  text-align: right;
+  font-family: var(--f-ui);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+@media (max-width: 1080px) {
+  .kashida-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* ---------- تثبيت ---------- */
 
 .install-badge {
@@ -2183,7 +2313,7 @@ input[type='range']::-webkit-slider-thumb {
     inset-inline: 0;
     z-index: 50;
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
+    grid-template-columns: repeat(7, 1fr);
     gap: 2px;
     padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
     background: color-mix(in srgb, var(--paper) 92%, transparent);
